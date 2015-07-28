@@ -2,6 +2,7 @@
 
 Some more content
 
-![My Unicorn](https://github.com/unicorn.png)
+![Licensing icon placeholder](https://licensebuttons.net/l/by/3.0/88x31.png)
 
 [Page 2a](initial-content-2a)
+

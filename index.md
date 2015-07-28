@@ -7,3 +7,4 @@ Some content
 [Page 2](initial-content-2)
 
 [Page 3](initial-content-3)
+
