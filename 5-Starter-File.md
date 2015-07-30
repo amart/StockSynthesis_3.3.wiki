@@ -4,7 +4,7 @@ SS begins by reading the file STARTER.SS. Its format and content is as follows. 
 
 Typical Value | Options | Description
 ------------- | ------- | -----------
-#C this is a starter comment | Must begin with "#C", then rest of line is free form | All lines in this file beginning with #C will be retained and written to the top of several output files
+#C this is a starter comment | Must begin with "#C", then rest of line is free form | All lines in this file beginning with "#C" will be retained and written to the top of several output files
 DataFilename.DAT | DataFilename.DAT | Filename of the data file
 ControlFilename.CTL | ControlFilename.CTL | Filename of the control file
 0 | Initial parameter values: 0=use values in control file; 1=use ss3.par after reading setup in the control file | Don’t use this if there have been any changes to the control file that would alter the number or order of parameters stored in the SS3.par file. Values in SS3.par can be edited, carefully
