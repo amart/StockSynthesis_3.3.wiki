@@ -1,5 +1,5 @@
-# Initial content page 2
+# File Organization
 
-Some more content
+Files
 
 ![Licensing icon placeholder](https://licensebuttons.net/l/by/3.0/88x31.png)
