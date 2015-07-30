@@ -16,3 +16,7 @@
 
 [4. Computer requirements and recommendations](4-Computer-Requirements-and-Recommendations)
 
+[5. Starter file](5-Starter-File)
+
+[6. Forecast file](6-Forecast-File)
+
