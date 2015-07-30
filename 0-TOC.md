@@ -25,7 +25,6 @@
 [8. Data file](8-Data-File)
 
 [9. Control file](9-Control-File)
-...
 
 [9.3.1.13 Spawner-Recruitment Functions](9.3.1.13-Spawner-Recruitment-Functions)
 
