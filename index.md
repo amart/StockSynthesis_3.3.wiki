@@ -20,3 +20,8 @@
 
 [6. Forecast file](6-Forecast-File)
 
+[7. Optional input files](7-Optional-Input-Files)
+
+[8. Data file](8-Data-File)
+
+[9. Control file](9-Control-File)
