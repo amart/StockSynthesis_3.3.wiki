@@ -24,4 +24,4 @@ ControlFilename.CTL | ControlFilename.CTL | Filename of the control file
 -1 | X | X
 2 | X | X
 
-[Long table]
+long table goes here
