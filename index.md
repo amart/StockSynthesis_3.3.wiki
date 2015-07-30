@@ -1,12 +1,12 @@
 # Welcome to the StockSynthesis_3.3 wiki!
 
-Some content
+## Table of contents
 
 [1. Introduction](1-Introduction)
 
-[Page 2](initial-content-2)
+[2. File organization](2-FileOrganization)
 
-[Page 2a](initial-content-2a)
+[2.1 Input files](2.1-InputFiles)
 
-[Page 3](initial-content-3)
+[2.2 Output files](2.2-OutputFiles)
 
