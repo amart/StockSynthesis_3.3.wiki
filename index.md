@@ -2,7 +2,7 @@
 
 Some content
 
-[Page 1](initial-content-1)
+[1. Introduction](1-Introduction)
 
 [Page 2](initial-content-2)
 
