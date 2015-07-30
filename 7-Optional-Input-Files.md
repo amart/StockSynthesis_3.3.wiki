@@ -1,5 +1,7 @@
 # Optional input files
 
+These files are optional.
+
 **RUNNUMBER.SS**
 This file contains a single integer value. It is read when the program starts, incremented by 1, used when processing the profile value inputs (see below), used as an identifier in the batch output, then saved with the incremented value. Note that this incrementation may not occur if a run crashes.
 
