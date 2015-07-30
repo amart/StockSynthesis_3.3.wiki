@@ -10,3 +10,9 @@
 
 [2.2 Output files](2.2-Output-Files)
 
+[2.3 Auxiliary files](2.3-Auxiliary-Files)
+
+[3. Starting SS](3-Starting-SS)
+
+[4. Computer requirements and recommendations](4-Computer-Requirements-and-Recommendations)
+
