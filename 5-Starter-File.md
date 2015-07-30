@@ -11,5 +11,17 @@ ControlFilename.CTL | ControlFilename.CTL | Filename of the control file
 1 | Run display detail: 0=none other than ADMB outputs; 1=one brief line of display for each iteration; 2=fuller display per iteration | With option 2, the display shows value of each logL component for each iteration and it displays where crash penalties are created
 1 | Detailed age-structured report in REPORT.SSO: 0 = omit catch-at-age for each fleet and cohort; 1 = include all output | 
 0 | Check-up: 0=omit; 1=write detailed intermediate calculations to CHECKUP.SSO during first call | This output is largely unformatted and undocumented and is mostly used by the developer.
+0 | X | X
+1 | X | X
+1 | X | X
+1 | X | X
+1 | X | X
+8 | X | X
+10 | X | X
+2 | X | X
+0.0 | X | X
+-1 | X | X
+-1 | X | X
+2 | X | X
 
 [Long table]
