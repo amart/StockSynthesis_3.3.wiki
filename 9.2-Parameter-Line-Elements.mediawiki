@@ -2,13 +2,13 @@
 
 A primary role of the SS control file is to define the parameters to be used by the model. The general syntax of a parameter line is described here. Parameter lines will be used in three sections of the control file: (1) natural mortality and growth; (2) spawner-recruitment, initial F and catchability; and (3) selectivity. The first seven elements of a parameter line are used in every section and will be referred to as a short parameter line. The remaining elements are used just in sections (1) and (3). Each parameter line contains:
 
-{| 
+{| class="wikitable"
 ! Item !! Amount !! Cost
-| -
+|-
 | style="text-align:left;" 1 || LO || Minimum value for the parameter
-| -
+|-
 | 2 || HI || Maximum value for the parameter
-| -
+|-
 | 3 || INIT || Initial value for the parameter. If the SS3.PAR file is read, it overwrites these INIT values
 |}
 
