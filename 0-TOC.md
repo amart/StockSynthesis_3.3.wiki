@@ -26,7 +26,7 @@
 
 [9. Control file](9-Control-File)
 
-[9.3.1.13 Spawner-Recruitment Functions](9.3.1.13-Spawner-Recruitment-Functions)
+[9.3.13.1 Spawner-Recruitment Functions](9.3.13.1-Spawner-Recruitment-Functions)
 
 [10. Output files](10-Output-Files)
 
