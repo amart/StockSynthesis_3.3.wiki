@@ -1,0 +1,31 @@
+== Overview of control file ==
+
+#. Number of growth patterns and sub-morphs
+#. Design matrix for assignment of recruitment to area/season/growth pattern
+#. Design matrix for movement between areas
+#. Definition of time blocks that can be used for time-varying parameters
+#. Specifications for mortality, growth and fecundity
+#. Natural mortality and growth parameters for each gender x growth pattern
+#. Maturity, fecundity and weight-length for each gender
+#. Recruitment distribution parameters for each area, season, growth pattern
+#. Cohort growth deviation
+#. Environmental link parameters for any MG parameters that use a link
+#. Time-varying setup for any MG parms that use blocks
+#. Seasonal effects on biology parameters (new in v3)
+#. Phase for any MG parms that use annual deviations
+#. Spawner-Recruitment parameters
+#. Recruitment deviations (much revised in v3)
+#. Method for calculating fishing mortality (F)
+#. Initial equilibrium F for each fleet
+#. Catchability (Q) setup for each fleet and survey (expanded options for random devs in v3)
+#. Catchability parameters
+#. Length selectivity, retention, discard mortality setup for each fleet and survey
+#. Age selectivity setup for each fleet and survey
+#. Parameters for length selectivity, retention, discard mortality for each fleet and survey
+#. Parameters for age selectivity for each fleet and survey
+#. Environmental link parameters for any selectivity/retention parameters that use a link
+#. Time-varying setup for any selectivity/retention parameters that use blocks
+#. Phase for any selectivity/retention parameters that use random annual deviations
+#. Tag-recapture parameters
+#. Variance adjustments
+#. Lambdas for likelihood components
