@@ -27,5 +27,3 @@ A primary role of the SS control file is to define the parameters to be used by 
 |-
 | ... || ... || ...
 |}
-
-table goes here
