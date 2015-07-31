@@ -5,7 +5,7 @@ A primary role of the SS control file is to define the parameters to be used by 
 {| class="wikitable"
 ! Item !! Amount !! Cost
 |-
-| style="text-align:left;" 1 || LO || Minimum value for the parameter
+| style="text-align:left;"| 1 || LO || Minimum value for the parameter
 |-
 | 2 || HI || Maximum value for the parameter
 |-
