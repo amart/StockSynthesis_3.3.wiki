@@ -26,6 +26,10 @@
 
 [9. Control file](9-Control-File)
 
+[9.1 Overview of Control file](9.1-Overview-of-Control-File)
+
+[9.2 Parameter line elements](9.2-Parameter-Line-Elements)
+
 [9.3.13.1 Spawner-Recruitment Functions](9.3.13.1-Spawner-Recruitment-Functions)
 
 [10. Output files](10-Output-Files)
