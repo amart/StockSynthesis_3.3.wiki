@@ -25,7 +25,7 @@ A primary role of the SS control file is to define the parameters to be used by 
 |-
 | 9 || USE_DEV || Invokes use of the dev vector
 |-
-| ... || ||
+| ... || ... || ...
 |}
 
 table goes here
