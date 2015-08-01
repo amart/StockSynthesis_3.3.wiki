@@ -2,9 +2,13 @@
 git fetch
 git pull
 
-pandoc 1-Introduction.md 2-File-Organization.md 2.1-Input-Files.md 2.2-Output-Files.md 2.3-Auxiliary-Files.md 3-Starting-SS.md 4-Computer-Requirements-and-Recommendations.md 5-Starter-File.md 6-Forecast-File.md 7-Optional-Input-Files.md 8-Data-File.md 9-Control-File.md 9.3.1.13-Spawner-Recruitment-Functions.md 10-Output-Files.md 11-Running-SS.md 12-Special-Setups.md 13-Change-Log.md 14-Appendix-A.md 15-Appendix-B.md 16-Example-Input-Files.md References.md -o SS330wiki.tex
+pandoc -f markdown 1-Introduction.md 2-File-Organization.md 2.1-Input-Files.md 2.2-Output-Files.md 2.3-Auxiliary-Files.md 3-Starting-SS.md 4-Computer-Requirements-and-Recommendations.md 5-Starter-File.md 6-Forecast-File.md 7-Optional-Input-Files.md 8-Data-File.md 9-Control-File.md -o SS330wiki.1.tex
 
-cat startdoc.tex SS330wiki.tex enddoc.tex > SS330.tex
+pandoc -f mediawiki 9.1-Overview-of-Control-File.mediawiki 9.2-Parameter-Line-Elements.mediawiki -o SS330wiki.2.tex
+
+pandoc -f markdown 9.3.13.1-Spawner-Recruitment-Functions.md 10-Output-Files.md 11-Running-SS.md 12-Special-Setups.md 13-Change-Log.md 14-Appendix-A.md 15-Appendix-B.md 16-Example-Input-Files.md References.md -o SS330wiki.3.tex
+
+cat startdoc.tex SS330wiki.?.tex enddoc.tex > SS330.tex
 
 pdflatex SS330.tex
 
