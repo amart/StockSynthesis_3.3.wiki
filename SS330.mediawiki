@@ -121,8 +121,6 @@ SS runs as a DOS program with text-based input. The executable is named ''ss3.ex
 
 SS is compiled to run under DOS with a 32-bit or 64-bit Windows operating system. It is recommended that the computer have at least a 2.0 Ghz processor and 2 GB of RAM. In addition SS has now been successfully compiled in Linux.
 
-==  ==
-
 = 6. Starter File =
 
 SS begins by reading the file STARTER.SS. Its format and content is as follows. Note that the term COND in the Typical Value column means that the existence of input shown there is conditional on a value specified earlier in the file. Omit or comment out these entries if the appropriate condition has not been selected.
@@ -301,8 +299,6 @@ The specification of options for forecasts is contained in the mandatory input f
 |999
 |}
 
-==  ==
-
 = 8. Optional Input Files =
 
 == 8.1 Empirical Weight-at-Age (wtatage.ss) ==
@@ -437,8 +433,6 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 ** From real month, SS calculates the season in which an observation occurred and calculates the elapsed time from the beginning of that season for mortality.
 ** SS also calculates the subseason in which the observation occurred and uses the age-length distribution at that time for calculation of the sampled size distribution for that observation.
 
-===  ===
-
 == 9.3 Data File Syntax ==
 
 ==== 9.3.1 Model Dimensions ====
@@ -489,8 +483,6 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 |
 |
 |}
-
-====  ====
 
 ==== 9.3.2 Fleet Definitions and Catch ====
 
@@ -5476,6 +5468,8 @@ All of the files below are ''*.ss_new'' files as output by SS.
 
 == 17.1 STARTER.SS ==
 
+<tt>
+
 <nowiki>#</nowiki>V3.23b
 
 <nowiki>#</nowiki>C starter comment here
@@ -5538,11 +5532,19 @@ simple.ctl
 
 999 # check value for end of file
 
+</tt>
+
 == <span id="_Toc329693531" class="anchor"><span id="_Toc334088544" class="anchor"></span></span>17.2 RUNNUMBER.SS ==
+
+<tt>
 
 7
 
+</tt>
+
 == <span id="_Toc329693532" class="anchor"><span id="_Toc334088545" class="anchor"></span></span>17.3 PROFILEVALUES.SS ==
+
+<tt>
 
 2 # number of parameters using profile feature
 
@@ -5558,9 +5560,13 @@ simple.ctl
 
 13.0 # value for second selected parameter when runnumber equals 3
 
+</tt>
+
 etc.
 
 == <span id="_Toc329693533" class="anchor"><span id="_Toc334088546" class="anchor"></span></span>17.4 FORECAST.SS ==
+
+<tt>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -5670,7 +5676,11 @@ etc.
 
 999 # verify end of input
 
+</tt>
+
 == <span id="_Toc329693534" class="anchor"><span id="_Toc334088547" class="anchor"></span></span>17.5 CONTROL FILE ==
+
+<tt>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -6216,7 +6226,11 @@ etc.
 
 999
 
+</tt>
+
 == <span id="_Toc329693535" class="anchor"><span id="_Toc334088548" class="anchor"></span></span>17.6 DATA FILE ==
+
+<tt>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -6649,6 +6663,8 @@ FISHERY1%SURVEY1%SURVEY2
 999
 
 <nowiki>#</nowiki>
+
+</tt>
 
 = References =
 
