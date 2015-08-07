@@ -4840,7 +4840,7 @@ This example will run a profile on natural mortality and spawner-recruitment ste
 
 Create a PROFILEVALUES.SS file
 
-<tt>
+<code>
 2 # number of parameters using profile feature
 
 0.16 # value for first selected parameter when runnumber equals 1
@@ -4854,7 +4854,7 @@ Create a PROFILEVALUES.SS file
 0.18 # value for first selected parameter when runnumber equals 3
 
 0.40 # value for second selected parameter when runnumber equals 3
-</tt>
+</code>
 
 etc.; make it as long as you like.
 
@@ -4968,16 +4968,16 @@ When SS switches to MCMC or MCEVAL mode, it sets all the bias adjustment factors
 
 A collection of functions developed as a package, r4ss, for the statistical software R has been created to explore SS model output. The functions include tools for summarizing and plotting results, manipulating files, visualizing model parameterizations, and various other tasks. Currently, information on the code can be found at code.goole.com/p/r4ss which facilities exploration of the functions, code, information on any major changes, and allows for submission of questions or issues. Specific information on the R package, r4ss, can be found on the CRAN website (cran.r-project.org/web/packages/r4ss/index.html). The software package is under constant development to maintain compatibility with new versions of SS and to improve functionality. The code in package form can be installed within R using the commands:
 
-<tt>
+<code>
 :&gt; install.packages(“r4ss”)
-:&gt; library(r4ss).
-</tt>
+:&gt; library(r4ss)
+</code>
 
 After the package has been install updates can be obtained by:
 
-<tt>
+<code>
 :&gt; update_r4ss_files()
-</tt>
+</code>
 
 Two of the most commonly useful functions for model diagnostics are SS_output and SS_plots. After running a model using SS the report can be read into R by the SS_output function which stores quantities in a list with named objects. The SS_plots function creates a series of plots that are useful to visual the model fit to the data and the estimated and fixed parameters.
 
@@ -5468,7 +5468,7 @@ All of the files below are ''*.ss_new'' files as output by SS.
 
 == 17.1 STARTER.SS ==
 
-<tt>
+<code>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -5532,19 +5532,19 @@ simple.ctl
 
 999 # check value for end of file
 
-</tt>
+</code>
 
 == <span id="_Toc329693531" class="anchor"><span id="_Toc334088544" class="anchor"></span></span>17.2 RUNNUMBER.SS ==
 
-<tt>
+<code>
 
 7
 
-</tt>
+</code>
 
 == <span id="_Toc329693532" class="anchor"><span id="_Toc334088545" class="anchor"></span></span>17.3 PROFILEVALUES.SS ==
 
-<tt>
+<code>
 
 2 # number of parameters using profile feature
 
@@ -5560,13 +5560,13 @@ simple.ctl
 
 13.0 # value for second selected parameter when runnumber equals 3
 
-</tt>
+</code>
 
 etc.
 
 == <span id="_Toc329693533" class="anchor"><span id="_Toc334088546" class="anchor"></span></span>17.4 FORECAST.SS ==
 
-<tt>
+<code>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -5676,11 +5676,11 @@ etc.
 
 999 # verify end of input
 
-</tt>
+</code>
 
 == <span id="_Toc329693534" class="anchor"><span id="_Toc334088547" class="anchor"></span></span>17.5 CONTROL FILE ==
 
-<tt>
+<code>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -6226,11 +6226,11 @@ etc.
 
 999
 
-</tt>
+</code>
 
 == <span id="_Toc329693535" class="anchor"><span id="_Toc334088548" class="anchor"></span></span>17.6 DATA FILE ==
 
-<tt>
+<code>
 
 <nowiki>#</nowiki>V3.23b
 
@@ -6664,7 +6664,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 <nowiki>#</nowiki>
 
-</tt>
+</code>
 
 = References =
 
