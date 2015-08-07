@@ -36,9 +36,9 @@ Subseasons 22
 
 Version conditional read 12
 
-= <span id="_Toc329693427" class="anchor"><span id="_Toc334088434" class="anchor"></span></span>3. File Organization =
+= 3. File Organization =
 
-== <span id="_Toc329693428" class="anchor"><span id="_Toc334088435" class="anchor"></span></span>3.1 Input Files ==
+== 3.1 Input Files ==
 
 # ''STARTER.SS'': required file containing filenames of the data file and the control file plus other run controls (required).
 # &lt;''datafile''&gt;: file containing model dimensions and the data with file extension .dat (required)
@@ -48,7 +48,7 @@ Version conditional read 12
 # ''RUNNUMBER''.SS: file containing a single number used as runnumber in output to CUMREPORT.SSO and in the processing of PROFILEVALUES.SS (optional)
 # ''PROFILEVALUES''.SS: file contain special conditions for batch file processing (optional)
 
-== <span id="_Toc329693429" class="anchor"><span id="_Toc334088436" class="anchor"></span></span>3.2 Output Files ==
+== 3.2 Output Files ==
 
 # ''SS3.PAR, SS3.STD, SS3.REP, SS3.COR'' etc. standard ADMB output files
 # ''Echoinput.sso'': This file is produced while reading the input files and includes an annotated echo of the input. The sole purpose of this output file is debugging input errors.
@@ -65,7 +65,7 @@ Version conditional read 12
 # ''Forecast.ss_new'': New version of the forecast file with annotations.
 # ''REBUILD.DAT'': Output formatted for direct input to Andre Punt’s rebuilding analysis package. Cumulative output is output to REBUILD.SS (useful when doing MCMC or profiles).
 
-== <span id="_Toc329693430" class="anchor"><span id="_Toc334088437" class="anchor"></span></span>3.3 Auxiliary Files ==
+== 3.3 Auxiliary Files ==
 
 <ol style="list-style-type: decimal;">
 <li><p>''SS3-OUTPUT.XLS'': Excel file with macros to read ''report.sso'' and display results</p></li>
@@ -113,7 +113,7 @@ Version conditional read 12
 <li><p>Excel file to explore SS movement parameterization.</p></li></ol>
 </li></ol>
 
-= <span id="_Toc329693431" class="anchor"><span id="_Toc334088438" class="anchor"></span></span>4. Starting SS =
+= 4. Starting SS =
 
 SS runs as a DOS program with text-based input. The executable is named ''ss3.exe''. It can be run at the command prompt in a DOS window, or called from another program, such as R or the SS-GUI or a DOS batch file. See the section in this manual on use of batch file which can allow ''ss3.exe'' to reside in a separate directory. Sometimes you may receive a version of SS with array checking turned on (''SS-safe.exe'') or without array checking (''SS_opt.exe''). In this case, it is recommended to rename the one you are planning to use to ''SS3.exe'' before running it. Communication with the program is through text files. When the program first starts, it reads the file ''STARTER.SS'', which must be located in the same directory from which SS is being run. The file ''STARTER.SS'' contains required input information plus references to other required input files, as described in the File Organization section. Output from SS is as text files containing specific keywords. Output processing programs, such as the SS GUI, Excel, or R can search for these keywords and parse the specific information located below that keyword in the text file.
 
@@ -132,7 +132,7 @@ SS begins by reading the file STARTER.SS. Its format and content is as follows. 
 |-
 |'''Typical Value'''
 |-
-|#C this is a starter comment
+|<pre>#</pre>C this is a starter comment
 |-
 |data_file.dat
 |-
@@ -206,7 +206,7 @@ The specification of options for forecasts is contained in the mandatory input f
 |-
 |'''Typical Value'''
 |-
-|#C forecast comment
+|<pre>#</pre>C forecast comment
 |-
 |1
 |-
@@ -311,16 +311,16 @@ With version 3.04, SS adds the capability to read empirical body weight at age f
 
 The format of this input file is:
 
-# syntax for optional input file: wtatage.ss
+<pre>#</pre> syntax for optional input file: wtatage.ss
 
 {|
 !10
-!#N rows
+!<pre>#</pre>N rows
 |-
 |40
-|#N ages (equal to MaxAge)
+|<pre>#</pre>N ages (equal to MaxAge)
 |-
-|#Yr
+|<pre>#</pre>Yr
 |seas
 |-
 |-1971
@@ -377,10 +377,9 @@ USAGE Note:
 
 If one of the batch runs crashes before saving the updated value of runnumber.ss, then the processing of the profilevalue.ss will not proceed as expected. Check the output carefully until a more robust procedure is developed.
 
-= <br />
-9. Data File =
+= 9. Data File =
 
-== <span id="_Toc329693437" class="anchor"><span id="_Toc334088444" class="anchor"></span></span>9.1 Overview of Data File ==
+== 9.1 Overview of Data File ==
 
 # Dimensions (years, ages, N fleets, N surveys, etc.)
 # Fleet and survey names, timing, etc.
@@ -398,7 +397,7 @@ If one of the batch runs crashes before saving the updated value of runnumber.ss
 # Stock composition
 # Environmental data
 
-== <span id="_Toc329693438" class="anchor"><span id="_Toc334088445" class="anchor"></span></span>9.2 Units of Measure ==
+== 9.2 Units of Measure ==
 
 The normal units of measure are as follows:
 
@@ -440,15 +439,15 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 
 ===  ===
 
-== <span id="_Toc329693439" class="anchor"><span id="_Toc334088446" class="anchor"></span></span>9.3 Data File Syntax ==
+== 9.3 Data File Syntax ==
 
-==== <span id="_Toc329693440" class="anchor"><span id="_Toc334088447" class="anchor"></span></span>9.3.1 Model Dimensions ====
+==== 9.3.1 Model Dimensions ====
 
 {|
 !'''Typical Value'''
 !'''Description'''
 |-
-|#C data using new survey
+|<pre>#</pre>C data using new survey
 |Data file comment. Must start with #C to be retained then written to top of various output files. These comments can occur anywhere in the data file, but must have #C in columns 1-2.
 |-
 |
@@ -498,11 +497,11 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 The catch data input has been modified to improve the user flexibility to add/subtract fishing and survey fleets to a model set-up.. The fleet setup input is transposed so each fleet is now a row.
 
 {|
-!# Inputs that define the fishing and survey fleets
+!<pre>#</pre> Inputs that define the fishing and survey fleets
 |-
 |2
 |-
-|#Fleet_Type
+|<pre>#</pre>Fleet_Type
 |-
 |1
 |-
@@ -562,9 +561,9 @@ In addition, it is possible to collapse the number of seasons. So if a season va
 |-
 |
 |-
-|#Catches by year, season for every fleet
+|<pre>#</pre>Catches by year, season for every fleet
 |-
-|#Year
+|<pre>#</pre>Year
 |-
 |1971
 |-
@@ -582,13 +581,13 @@ In addition, it is possible to collapse the number of seasons. So if a season va
 
 If a bycatch fleet is used, continuous F (F_method 2) must be used and are exluded from the catch log liklihood. Bycatch fleets have selectivity and retention functions, so even though they are considered to have unknown catch levels, this does not mean that their retained catch is zero. SS v3.3 will later add the option for bycatch fleets to have retained and discarded catch calculated or have all their catch be assigned to discard. MSY and yield per recruit are calculated in terms of dead catch, and currently include catch from bycatch fleets. Future bycatch fleet options will address this.
 
-==== <span id="_Toc329693442" class="anchor"><span id="_Toc334088449" class="anchor"></span></span>9.3.3 Abundance Indices ====
+==== 9.3.3 Abundance Indices ====
 
 {|
 !16
-!#N observations (Need to do manual count and enter N here)
+!<pre>#</pre>N observations (Need to do manual count and enter N here)
 |-
-|#_Fleet/Survey ID Numer
+|<pre>#</pre>_Fleet/Survey ID Numer
 |Units (0=num; 1=bio; 2=F)
 |-
 |1
@@ -619,13 +618,13 @@ If a bycatch fleet is used, continuous F (F_method 2) must be used and are exlud
 Concept
 
 <ul>
-<li><blockquote><p>For fishing fleets. CPUE is defined in terms of retained catch (biomass or numbers). For fishery independent surveys, retention/discard is not defined so CPUE is implicitly in terms of total CPUE. If a survey has its selectivity mirrored to that of a fishery, only the selectivity is mirrored so the expected CPUE for this mirrored survey is in terms of total catch. Also, fishing effort is related to F, which is the F for total catch.</p></blockquote></li>
-<li><blockquote><p>If the statistical analysis used to create the CPUE index of a fishery has been conducted in such a way that its inherent size/age selectivity differs from the size/age selectivity estimated from the fishery’s size and age composition, then you may want to enter the CPUE as if it was a separate survey and with a selectivity that differs from the fishery’s estimated selectivity. The need for this split arises because the fishery size and age composition should be derived through a catch-weighted approach (to appropriately represent the removals by the fishery) and the CPUE should be derived through an area-weighted GLM (to appropriately serve as if it was a survey of stock abundance).</p></blockquote></li>
-<li><blockquote><p>If the fishery or survey has time-varying selectivity, then this changing selectivity will be taken into account when calculating expected values for the CPUE or survey index.</p></blockquote></li>
-<li><blockquote><p>Month: Previously, SS expected input of the integer season and also a fleet-specific value for season timing (fraction of elapsed season when survey occurs). This has been replaced by the entry of month as a real number. SS will calculate which season that month occurs in according to the season durations assigned in the data file [NOTE: this calculation may not be robust to quarters as years]. Then SS will calculate the fraction of the elapsed season for each instance of each survey, and it will calculate the subseason in which this survey instance occurs for the purpose of calculation of the length-at-age. [New in Version 3.30]</p></blockquote></li></ul>
+<li><p>For fishing fleets. CPUE is defined in terms of retained catch (biomass or numbers). For fishery independent surveys, retention/discard is not defined so CPUE is implicitly in terms of total CPUE. If a survey has its selectivity mirrored to that of a fishery, only the selectivity is mirrored so the expected CPUE for this mirrored survey is in terms of total catch. Also, fishing effort is related to F, which is the F for total catch.</p></li>
+<li><p>If the statistical analysis used to create the CPUE index of a fishery has been conducted in such a way that its inherent size/age selectivity differs from the size/age selectivity estimated from the fishery’s size and age composition, then you may want to enter the CPUE as if it was a separate survey and with a selectivity that differs from the fishery’s estimated selectivity. The need for this split arises because the fishery size and age composition should be derived through a catch-weighted approach (to appropriately represent the removals by the fishery) and the CPUE should be derived through an area-weighted GLM (to appropriately serve as if it was a survey of stock abundance).</p></li>
+<li><p>If the fishery or survey has time-varying selectivity, then this changing selectivity will be taken into account when calculating expected values for the CPUE or survey index.</p></li>
+<li><p>Month: Previously, SS expected input of the integer season and also a fleet-specific value for season timing (fraction of elapsed season when survey occurs). This has been replaced by the entry of month as a real number. SS will calculate which season that month occurs in according to the season durations assigned in the data file [NOTE: this calculation may not be robust to quarters as years]. Then SS will calculate the fraction of the elapsed season for each instance of each survey, and it will calculate the subseason in which this survey instance occurs for the purpose of calculation of the length-at-age. [New in Version 3.30]</p></li></ul>
 
-<blockquote>Fleet/Survey
-</blockquote>
+Fleet/Survey
+
 * Fishing fleets and surveys are consecutively numbered throughout SS (e.g. three fishing fleets could have ID numbers 1, 2 and 4; and 2 surveys get ID numbers 3 and 4).
 
 Units
@@ -638,18 +637,19 @@ Error distribution
 <li><p>-1 = normal error</p></li>
 <li><p>0 = lognormal error</p></li>
 <li><p>&gt;0 = Student’s T-distribution in log space with degrees of freedom equal to this value. For DF&gt;30, results will be nearly identical to that for lognormal distribution. A DF value of about 4 gives a fat-tail to the distribution (see Chen (2003)). The se values entered in the data file must be the standard error in log<sub>e</sub> space.</p></li>
-<li><blockquote><p>Abundance indices typically have a lognormal error structure with units of standard error of log<sub>e</sub>(index). If the variance of the observations is available only as a CV, then the value of se can be approximated as <math>\sqrt{\log_{e}\left( 1 + \mathrm{\text{CV}}^{2} \right)}</math> where CV is the standard error of the observation divided by the mean value of the observation.</p></blockquote></li>
-<li><blockquote><p>For the normal error structure, the entered values for se are interpreted directly as a se in arithmetic space and not as a CV. Thus switching from a lognormal to a normal error structure forces the user to provide different values for the se input in the data file.</p></blockquote></li>
-<li><blockquote><p>If the data exist as a set of normalized Z-scores, you can either: assert a lognormal error structure after entering the data as exp(Z-score) because it will be logged by SS. Preferably, the Z-scores would be entered directly and the normal error structure would be used.</p></blockquote></li></ul>
+<li><p>Abundance indices typically have a lognormal error structure with units of standard error of log<sub>e</sub>(index). If the variance of the observations is available only as a CV, then the value of se can be approximated as <math>\sqrt{\log_{e}\left( 1 + \mathrm{\text{CV}}^{2} \right)}</math> where CV is the standard error of the observation divided by the mean value of the observation.</p></li>
+<li><p>For the normal error structure, the entered values for se are interpreted directly as a se in arithmetic space and not as a CV. Thus switching from a lognormal to a normal error structure forces the user to provide different values for the se input in the data file.</p></li>
+<li><p>If the data exist as a set of normalized Z-scores, you can either: assert a lognorm
+al error structure after entering the data as exp(Z-score) because it will be logged by SS. Preferably, the Z-scores would be entered directly and the normal error structure would be used.</p></li></ul>
 
 Data Format
 
 <ul>
-<li><blockquote><p>Year values that are before start year or after end year are excluded from model, so the easiest way to include provisional data in a data file is to put a negative sign on its year value.</p></blockquote></li>
-<li><blockquote><p>Duplicate survey observations are not allowed.</p></blockquote></li>
-<li><blockquote><p>Observations can be entered in any order, except if the super-year feature is used.</p></blockquote></li>
-<li><blockquote><p>Observations that are to be included in the model but not included in the –logL need to have a negative sign on their fleet ID. Previously the code for not using observations was to enter the observation itself as a negative value. However, that old approach prevented use of a Z-score environmental index as a “survey”.</p></blockquote></li>
-<li><blockquote><p>Super-periods are turned on and then turned back off again by putting a negative sign on the season. Previously, super-periods were started and stopped by entering -9999 and the -9998 in the se field. See the “Data Super-Period” section of this manual for more information.</p></blockquote></li></ul>
+<li><p>Year values that are before start year or after end year are excluded from model, so the easiest way to include provisional data in a data file is to put a negative sign on its year value.</p></li>
+<li><p>Duplicate survey observations are not allowed.</p></li>
+<li><p>Observations can be entered in any order, except if the super-year feature is used.</p></li>
+<li><p>Observations that are to be included in the model but not included in the –logL need to have a negative sign on their fleet ID. Previously the code for not using observations was to enter the observation itself as a negative value. However, that old approach prevented use of a Z-score environmental index as a “survey”.</p></li>
+<li><p>Super-periods are turned on and then turned back off again by putting a negative sign on the season. Previously, super-periods were started and stopped by entering -9999 and the -9998 in the se field. See the “Data Super-Period” section of this manual for more information.</p></li></ul>
 
 * Special Surveys: Four special kinds of surveys are defined in SS. Here in the survey data section, there is no change in the way in which these survey data are entered. Then in the size-selectivity section of the control file, the selectivity pattern used to generate expected values for these surveys is specified by entering the selectivity pattern as 30, 31, 32, or 33. These four survey “selectivity” pattern options bypass the calculation of survey selectivity from explicit selectivity parameters.
 
@@ -675,25 +675,25 @@ Data Format
 |Age 0 recruits
 |}
 
-==== <span id="_Toc329693443" class="anchor"><span id="_Toc334088450" class="anchor"></span></span>9.3.4 Discard ====
+==== 9.3.4 Discard ====
 
 If discard is not a feature of a model specification, then just 2 inputs are needed:
 
 {|
 !0
-!# N fleets with discard
+!<pre>#</pre> N fleets with discard
 |-
 |0
-|# N discard observations
+|<pre>#</pre> N discard observations
 |}
 
 If discard is being used, the input syntax is:
 
 {|
 !3
-!# N fleets with discard
+!<pre>#</pre> N fleets with discard
 |-
-|#Fleet
+|<pre>#</pre>Fleet
 |Units
 |-
 |1
@@ -703,9 +703,9 @@ If discard is being used, the input syntax is:
 |2
 |-
 |2
-|#N observations
+|<pre>#</pre>N observations
 |-
-|#Year
+|<pre>#</pre>Year
 |Seas
 |-
 |1980
@@ -741,18 +741,18 @@ Discard Error Structure:
 ** Observations can be entered in any order, except if the super-period feature is used.
 * Cautionary Note: The use of CV as the measure of variance can cause a small discard value to appear to be overly precise, even with the minimum std.err. of the discard observation set to 0.001. In the control file, there is an option to add an extra amount of variance. This amount is added to the std.err., not to the CV, to help correct this problem of underestimated variance.
 
-==== <span id="_Toc329693444" class="anchor"><span id="_Toc334088451" class="anchor"></span></span>9.3.5 Mean Body Weight  ====
+==== 9.3.5 Mean Body Weight  ====
 
 This is the overall mean body weight across all selected sizes and ages. This may be useful in situations where individual fish are not measured but mean weight is obtainded by counting the number of fish in a specified sample, e.g. a 25 kg basket. Version 3.24r added the capability to use mean length data by modifying the mean weight data approach. Now observations can be entered in terms of mean length by setting switching the partition code to 10=all, 11=discard, and 12=retained rather than the 0,1, and 2 typically used with the mean body weight approach.
 
 {|
 !2
-!#N observations
+!<pre>#</pre>N observations
 |-
 |30
-|#Degrees of freedom for Student’s T distribution used to evaluate mean body weight deviations. (Not conditional, must be here even if no mean body wt observations.)
+|<pre>#</pre>Degrees of freedom for Student’s T distribution used to evaluate mean body weight deviations. (Not conditional, must be here even if no mean body wt observations.)
 |-
-|#Year
+|<pre>#</pre>Year
 |Seas
 |-
 |1990
@@ -763,18 +763,18 @@ This is the overall mean body weight across all selected sizes and ages. This ma
 |}
 
 <ul>
-<li><blockquote><p>Units must correspond to the units of body weight (or mean length in cm), normally kilograms.</p></blockquote></li>
-<li><blockquote><p>Error is entered as the coefficient of variation (CV) of the observed mean bodywt (or mean length).</p></blockquote></li>
-<li><blockquote><p>Mean bodywt observations (or mean length) have a T-distribution error structure.</p></blockquote></li>
-<li><blockquote><p>Expected value of mean bodywt (or mean length) is calculated in a way that incorporates effect of selectivity and retention</p></blockquote></li>
-<li><blockquote><p>New specification that first appears here is “Partition”, where:</p></blockquote>
+<li><p>Units must correspond to the units of body weight (or mean length in cm), normally kilograms.</p></li>
+<li><p>Error is entered as the coefficient of variation (CV) of the observed mean bodywt (or mean length).</p></li>
+<li><p>Mean bodywt observations (or mean length) have a T-distribution error structure.</p></li>
+<li><p>Expected value of mean bodywt (or mean length) is calculated in a way that incorporates effect of selectivity and retention</p></li>
+<li><p>New specification that first appears here is “Partition”, where:</p>
 <ul>
-<li><blockquote><p>0 means whole catch in units of weight (discard+retained)</p></blockquote></li>
-<li><blockquote><p>1 means discarded catch in units of weight</p></blockquote></li>
-<li><blockquote><p>2 means retained catch in units of weight</p></blockquote></li>
-<li><blockquote><p>10 means whole catch in units of length (discard+retained)</p></blockquote></li>
-<li><blockquote><p>11 means discarded catch in units of weight</p></blockquote></li>
-<li><blockquote><p>12 means retained catch in units of length</p></blockquote></li></ul>
+<li><p>0 means whole catch in units of weight (discard+retained)</p></li>
+<li><p>1 means discarded catch in units of weight</p></li>
+<li><p>2 means retained catch in units of weight</p></li>
+<li><p>10 means whole catch in units of length (discard+retained)</p></li>
+<li><p>11 means discarded catch in units of weight</p></li>
+<li><p>12 means retained catch in units of length</p></li></ul>
 </li></ul>
 
 ==== <span id="_Toc329693445" class="anchor"><span id="_Toc334088452" class="anchor"></span></span>9.3.6 Population Length Bins ====
@@ -845,7 +845,7 @@ While exploring the performance of models with finer bin structure, a potentiall
 <span id="_Toc329693446" class="anchor"></span>Length Composition
 
 {|
-!#Min Tail Compression
+!<pre>#</pre>Min Tail Compression
 !Contstant added to proportions
 !Combine males &amp; females
 !Compress Bins
@@ -855,13 +855,13 @@ While exploring the performance of models with finer bin structure, a potentiall
 |0.0001
 |0
 |0
-|#Fleet 1
+|<pre>#</pre>Fleet 1
 |-
 |0
 |0.0001
 |0
 |0
-|#Fleet 2
+|<pre>#</pre>Fleet 2
 |}
 
 * Minimum Tail Compression - Compress tails of composition until observed proportion is greater than this value; negative value causes no compression; Advise using no compression if data are very sparse, and especially if the set-up is using agecomp within length bins because of the sparseness of these data
@@ -871,13 +871,13 @@ While exploring the performance of models with finer bin structure, a potentiall
 Notes:
 
 <ul>
-<li><blockquote><p>The tail compression and added constant are used in the processing of both the length composition and the age composition data. They do not apply to the generalized size composition data.</p></blockquote></li>
-<li><blockquote><p>If broad length bins are used, then beware of steep selectivity and retention parameters. An overly steep curve can disappear within the domain of a single length bin, thus causing ADMB to lose track of its gradient</p></blockquote></li>
-<li><blockquote><p>The mean weight-at-length, maturity-at-length and size-selectivity are based on the mid-length of the population bins. So these quantities will be rougher approximations if broad bins are defined.</p></blockquote></li>
-<li><blockquote><p>Provide a wide enough range of population size bins so that the mean body weight-at-age will be calculated correctly for the youngest and oldest fish. If the growth curve extends beyond the largest size bin, then these fish will be assigned a length equal to the mid-bin size for the purpose of calculating their body weight.</p></blockquote></li>
-<li><blockquote><p>More bins create a bigger model internal structure and slower run times</p></blockquote></li>
-<li><blockquote><p>When fish recruit at age 0.0, they are assigned a size equal to the lower edge of the smallest population size bin.</p></blockquote></li>
-<li><blockquote><p>Fish smaller than the first data bin are placed in the first bin.</p></blockquote></li></ul>
+<li><p>The tail compression and added constant are used in the processing of both the length composition and the age composition data. They do not apply to the generalized size composition data.</p></li>
+<li><p>If broad length bins are used, then beware of steep selectivity and retention parameters. An overly steep curve can disappear within the domain of a single length bin, thus causing ADMB to lose track of its gradient</p></li>
+<li><p>The mean weight-at-length, maturity-at-length and size-selectivity are based on the mid-length of the population bins. So these quantities will be rougher approximations if broad bins are defined.</p></li>
+<li><p>Provide a wide enough range of population size bins so that the mean body weight-at-age will be calculated correctly for the youngest and oldest fish. If the growth curve extends beyond the largest size bin, then these fish will be assigned a length equal to the mid-bin size for the purpose of calculating their body weight.</p></li>
+<li><p>More bins create a bigger model internal structure and slower run times</p></li>
+<li><p>When fish recruit at age 0.0, they are assigned a size equal to the lower edge of the smallest population size bin.</p></li>
+<li><p>Fish smaller than the first data bin are placed in the first bin.</p></li></ul>
 
 {|
 !30
@@ -905,20 +905,20 @@ Example of a single length composition observation:
 |}
 
 <ul>
-<li><blockquote><p>In a 2 gender model, the data vector always has female data followed by male data, even if only one of the two genders has data that will be used (see “gender” note below).</p></blockquote></li>
-<li><blockquote><p>Each observation can be stored as one row for ease of data management in a spreadsheet and for sorting of the observations. However, the 6 header values, the female vector and the male vector could each be on a separate line because ADMB reads values consecutively from the input file and will move to the next line as necessary to read additional values.</p></blockquote></li>
-<li><blockquote><p>The composition observations can be in any order. However, if the super-period approach is used, then each super-periods’ observations must be contiguous in the data file.</p></blockquote></li>
-<li><blockquote><p>Gender Flag: If model has only one gender defined in the set-up, all observations must have gender set equal to 0 or 1.</p></blockquote></li>
-<li><blockquote><p>Gender flag in 2 gender model:</p></blockquote>
+<li><p>In a 2 gender model, the data vector always has female data followed by male data, even if only one of the two genders has data that will be used (see “gender” note below).</p></li>
+<li><p>Each observation can be stored as one row for ease of data management in a spreadsheet and for sorting of the observations. However, the 6 header values, the female vector and the male vector could each be on a separate line because ADMB reads values consecutively from the input file and will move to the next line as necessary to read additional values.</p></li>
+<li><p>The composition observations can be in any order. However, if the super-period approach is used, then each super-periods’ observations must be contiguous in the data file.</p></li>
+<li><p>Gender Flag: If model has only one gender defined in the set-up, all observations must have gender set equal to 0 or 1.</p></li>
+<li><p>Gender flag in 2 gender model:</p>
 <ul>
-<li><blockquote><p>Gender = 0 means combined male and female (must already be combined and information placed in the female portion of the data vector) (entries in male portion of vector must exist and will be ignored).</p></blockquote></li>
-<li><blockquote><p>Gender = 1 means female only (male entries must exist for correct data reading, then will be ignored)</p></blockquote></li>
-<li><blockquote><p>Gender = 2 means male only (female entries must exist and will be ignored after being read)</p></blockquote></li>
-<li><blockquote><p>Gender = 3 means both data from both genders will be used and they are scaled so that they together sum to 1.0</p></blockquote></li></ul>
+<li><p>Gender = 0 means combined male and female (must already be combined and information placed in the female portion of the data vector) (entries in male portion of vector must exist and will be ignored).</p></li>
+<li><p>Gender = 1 means female only (male entries must exist for correct data reading, then will be ignored)</p></li>
+<li><p>Gender = 2 means male only (female entries must exist and will be ignored after being read)</p></li>
+<li><p>Gender = 3 means both data from both genders will be used and they are scaled so that they together sum to 1.0</p></li></ul>
 </li>
-<li><blockquote><p>Partition indicates discard vs. retained (0=combined; 1=discard; 2=retained)</p></blockquote></li>
-<li><blockquote><p>If the value of year is negative, then that observation is not transferred into the working array. This feature is the easiest way to include observations in a data file but not to use them in a particular model scenario.</p></blockquote></li>
-<li><blockquote><p>If the value of fleet is negative, then the observation is processed and its logL is calculated, but this logL is not included in the total logL. This feature allows the user to see the fit to a provisional observation without having that observation affect the model.</p></blockquote></li></ul>
+<li><p>Partition indicates discard vs. retained (0=combined; 1=discard; 2=retained)</p></li>
+<li><p>If the value of year is negative, then that observation is not transferred into the working array. This feature is the easiest way to include observations in a data file but not to use them in a particular model scenario.</p></li>
+<li><p>If the value of fleet is negative, then the observation is processed and its logL is calculated, but this logL is not included in the total logL. This feature allows the user to see the fit to a provisional observation without having that observation affect the model.</p></li></ul>
 
 ==== <span id="_Toc329693447" class="anchor"><span id="_Toc334088453" class="anchor"></span></span>9.3.7 Age Composition ====
 
@@ -990,11 +990,11 @@ Here, the capability to create a distribution of age’ (e.g. age with possible 
 <ul>
 <li><p>SS is abile to create one ageing error matrix from parameters, rather than from an input vector. The range of conditions in which this newfeature will perform well has not been evaluated, so it should be considered as a preliminary implementation and subject to modification.</p>
 <ul>
-<li><blockquote><p>To invoke this option, for the selected ageing error vector, set the stddev of ageing error to a negative value for age 0. This will cause creation of an ageing error matrix from parameters and any age or size-at-age data that specify use of this ageerr pattern will use this matrix.Then in the control file, add 7 parameters below the cohort growth dev parameter. These parameters are described in the control file section of this manual.</p></blockquote></li></ul>
+<li><p>To invoke this option, for the selected ageing error vector, set the stddev of ageing error to a negative value for age 0. This will cause creation of an ageing error matrix from parameters and any age or size-at-age data that specify use of this ageerr pattern will use this matrix.Then in the control file, add 7 parameters below the cohort growth dev parameter. These parameters are described in the control file section of this manual.</p></li></ul>
 </li></ul>
 
 {|
-|#Min Tail Compression
+|<pre>#</pre>Min Tail Compression
 |Constant Added
 |-
 |0
@@ -1052,10 +1052,10 @@ An example age composition observation
 <li><p>As with the length comp data, a negative value for year causes the observation to not be read into the working matrix, a negative value for fleetcauses the observation to be included in expected values calculation, but not in contribution to total logL.</p></li>
 <li><p>Lbin lo, and Lbin hi are the range of length bins that this age composition observation refers to. Normally these are entered with a value of 1 and Maxbin. Whether these are entered as population bin number, length data bin number, or actual length is controlled by the value of the Length bin range method above.</p>
 <ul>
-<li><blockquote><p>Entering value of 0 or –1 for Lbin lo converts Lbin lo to 1;</p></blockquote></li>
-<li><blockquote><p>Entering value of 0 or –1 for Lbin hi converts Lbin hi to Maxbin;</p></blockquote></li>
-<li><blockquote><p>It is strongly advised to use the “-1” codes to select the full size range. If you use explicit values, then the model could unintentionally exclude information from some size range if the population bin structure is changed.</p></blockquote></li>
-<li><blockquote><p>In reporting to the comp_ report.sso, the reported Lbin_lo and Lbin_hi values are always converted to actual length.</p></blockquote></li></ul>
+<li><p>Entering value of 0 or –1 for Lbin lo converts Lbin lo to 1;</p></li>
+<li><p>Entering value of 0 or –1 for Lbin hi converts Lbin hi to Maxbin;</p></li>
+<li><p>It is strongly advised to use the “-1” codes to select the full size range. If you use explicit values, then the model could unintentionally exclude information from some size range if the population bin structure is changed.</p></li>
+<li><p>In reporting to the comp_ report.sso, the reported Lbin_lo and Lbin_hi values are always converted to actual length.</p></li></ul>
 </li></ul>
 
 ===== <span id="_Toc329693448" class="anchor"><span id="_Toc334088455" class="anchor"></span></span>9.3.7.2 Conditional Age’-at-Length: =====
@@ -1087,17 +1087,17 @@ The conditional age’-at-length approach can be used to analyze sex ratio-at-le
 
 0 #_combine males into females at or below this bin number
 
-# There are 4 females and 8 males in the 25th population length bin
+<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
 
 {|
 !1
-!#_N_age_bins # so all fish are put into a single &quot;age&quot; bin regardless of their true age
+!<pre>#</pre>_N_age_bins # so all fish are put into a single &quot;age&quot; bin regardless of their true age
 |-
 |10
-|# assigned &quot;age&quot; for this one bin
+|<pre>#</pre> assigned &quot;age&quot; for this one bin
 |-
 |1
-|#_N_ageerror_definitions
+|<pre>#</pre>_N_ageerror_definitions
 |-
 |10.5
 |10.5
@@ -1106,17 +1106,17 @@ The conditional age’-at-length approach can be used to analyze sex ratio-at-le
 |0.001
 |-
 |1
-|#_N_Agecomp_obs
+|<pre>#</pre>_N_Agecomp_obs
 |-
 |1
-|#_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
+|<pre>#</pre>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
 |-
 |0
-|#_combine males into females at or below this bin number
+|<pre>#</pre>_combine males into females at or below this bin number
 |-
-|# There are 4 females and 8 males in the 25th population length bin
+|<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
 |-
-|#Yr
+|<pre>#</pre>Yr
 |Seas
 |-
 |1971
@@ -1127,13 +1127,13 @@ If you have both real age data and sex ratio at length data, then you will need 
 
 {|
 !5
-!#_N_age_bins
+!<pre>#</pre>_N_age_bins
 |-
 |1 2 3 4 5
-|# assigned &quot;age&quot; for this one bin
+|<pre>#</pre> assigned &quot;age&quot; for this one bin
 |-
 |2
-|#_N_ageerror_definitions
+|<pre>#</pre>_N_ageerror_definitions
 |-
 |-1
 |1
@@ -1148,17 +1148,17 @@ If you have both real age data and sex ratio at length data, then you will need 
 |0.001
 |-
 |2
-|#_N_Agecomp_obs
+|<pre>#</pre>_N_Agecomp_obs
 |-
 |1
-|#_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
+|<pre>#</pre>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
 |-
 |0
-|#_combine males into females at or below this bin number
+|<pre>#</pre>_combine males into females at or below this bin number
 |-
-|# There are 4 females and 8 males in the 25th population length bin
+|<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
 |-
-|#Yr
+|<pre>#</pre>Yr
 |Seas
 |-
 |1971
@@ -1196,7 +1196,7 @@ An example observation:
 
 SS accepts input of time series of environmental data. Parameters can be made to be time-varying by making them a function of one of these environmental time series.
 
-# Parameter values can be a function of an environmental data series
+<pre>#</pre> Parameter values can be a function of an environmental data series
 
 {|
 !2
@@ -1223,9 +1223,9 @@ Example of 2 environmental observations
 |}
 
 <ul>
-<li><blockquote><p>Any years for which environmental data are not read are assigned a value of 0.0.</p></blockquote></li>
-<li><blockquote><p>It is permissible to include a year that is one year before the start year in order to assign environmental conditions for the initial equilibrium year. But this works only for recruitment parameters, not biology or selectivity parameters.</p></blockquote></li>
-<li><blockquote><p>Environmental data can be read for up to 100 years after the end year of the model. Then, if the recruitment-environment link has been activated, the future recruitments will be influenced by any future environmental data. This could be used to create a future “regime shift” by setting historical values of the relevant environmental variable equal to zero and future values equal to 1, in which case the magnitude of the regime shift would be dictated by the value of the environmental linkage parameter. Note that only future recruitment and growth can be modified by the environmental inputs; there are no options to allow environmentally-linked selectivity in the forecast years.</p></blockquote></li></ul>
+<li><p>Any years for which environmental data are not read are assigned a value of 0.0.</p></li>
+<li><p>It is permissible to include a year that is one year before the start year in order to assign environmental conditions for the initial equilibrium year. But this works only for recruitment parameters, not biology or selectivity parameters.</p></li>
+<li><p>Environmental data can be read for up to 100 years after the end year of the model. Then, if the recruitment-environment link has been activated, the future recruitments will be influenced by any future environmental data. This could be used to create a future “regime shift” by setting historical values of the relevant environmental variable equal to zero and future values equal to 1, in which case the magnitude of the regime shift would be dictated by the value of the environmental linkage parameter. Note that only future recruitment and growth can be modified by the environmental inputs; there are no options to allow environmentally-linked selectivity in the forecast years.</p></li></ul>
 
 ==== <span id="_Toc329693452" class="anchor"><span id="_Toc334088459" class="anchor"></span></span>9.3.10 Generalized size composition data ====
 
@@ -1239,22 +1239,22 @@ A new feature with SS_v3 is a generalized approach to size composition informati
 
 {|
 !2
-!# N WtFreq methods
+!<pre>#</pre> N WtFreq methods
 |-
 |25 4
-|#nbins per method
+|<pre>#</pre>nbins per method
 |-
 |2 1
-|#units per each method (1=biomass; 2=numbers)
+|<pre>#</pre>units per each method (1=biomass; 2=numbers)
 |-
 |3 2
-|#scale per each method ((1=kg; 2=lbs; 3=cm; 4=inches)
+|<pre>#</pre>scale per each method ((1=kg; 2=lbs; 3=cm; 4=inches)
 |-
 |0.00001 -1
-|#mincomp to add to each obs (entry for each method)
+|<pre>#</pre>mincomp to add to each obs (entry for each method)
 |-
 |40 5
-|#N observations per wtFreq method
+|<pre>#</pre>N observations per wtFreq method
 |}
 
 Then enter the lower edge of the bins for each method. The two row vectors shown below contain the bin definitions for methods 1 and 2 respectively:
@@ -1304,8 +1304,8 @@ Then enter the lower edge of the bins for each method. The two row vectors shown
 <li><p>Super-period capability is enabled for generalized size comps beginning with V3.20.</p></li>
 <li><p>There are two options for treating fish that in population size bins that are smaller than the smallest size frequency bin.</p>
 <ul>
-<li><blockquote><p>Option 1: By default, these fish are excluded (unlike length composition data where the small fish are automatically accumulated up into the first bin.</p></blockquote></li>
-<li><blockquote><p>Option 2: If the first size bin is given a negative value, then: accumulation is turned on and the negative of the entered value is used as the lower edge of the first size bin;</p></blockquote></li></ul>
+<li><p>Option 1: By default, these fish are excluded (unlike length composition data where the small fish are automatically accumulated up into the first bin.</p></li>
+<li><p>Option 2: If the first size bin is given a negative value, then: accumulation is turned on and the negative of the entered value is used as the lower edge of the first size bin;</p></li></ul>
 </li>
 <li><p>By choosing units=2 and scale=3, the size comp method can be nearly identical to the length comp method if the bins are set identically;</p></li>
 <li><p>Bin boundaries can be real numbers so obviously do not have to align with population length bin boundaries, SS interpolates as necessary;</p></li>
@@ -1315,7 +1315,7 @@ Then enter the lower edge of the bins for each method. The two row vectors shown
 An example observation is below. Note that its format is identical to the length composition data, including gender and partition options, except for the addition of the first column to indicate the size frequency method.
 
 {|
-!#Method
+!<pre>#</pre>Method
 !Yr
 !Seas
 !Fleet
@@ -1340,7 +1340,7 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 
 {|
 !1
-!#Do_Tags If this value is 0, then omit all entries below
+!<pre>#</pre>Do_Tags If this value is 0, then omit all entries below
 |-
 |COND =1 All subsequent tag-recapture entries must be omitted if Do_Tags = 0.
 |-
@@ -1357,10 +1357,10 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 |10
 |-
 |
-|#Release Data
+|<pre>#</pre>Release Data
 |-
 |
-|#TG
+|<pre>#</pre>TG
 |-
 |
 |1
@@ -1372,10 +1372,10 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 |3
 |-
 |
-|#Recapture Data
+|<pre>#</pre>Recapture Data
 |-
 |
-|#TG
+|<pre>#</pre>TG
 |-
 |
 |1
@@ -1411,7 +1411,7 @@ Stock composition data can be entered in SS as follows:
 
 {|
 !1
-!#Do morphcomp (if zero, then do not enter any further input below)
+!<pre>#</pre>Do morphcomp (if zero, then do not enter any further input below)
 |-
 |COND = 1
 |-
@@ -1425,7 +1425,7 @@ Stock composition data can be entered in SS as follows:
 |0.00001
 |-
 |
-|#Year
+|<pre>#</pre>Year
 |-
 |
 |1980
@@ -1446,7 +1446,7 @@ End of Data
 
 {|
 !'''999'''
-!#end of data file marker
+!<pre>#</pre>end of data file marker
 |}
 
 ==== <span id="_Toc329693456" class="anchor"><span id="_Toc334088462" class="anchor"></span></span>9.3.13 Excluding data ====
@@ -1506,8 +1506,7 @@ A time step that is within the time extent of the super-period can still have it
 
 The super-period concept can also be used to combine seasons within a year with multiple seasons. This usage could be preferred if fish are growing rapidly within the year so their effective age selectivity is changing within year as they grow; fish are growing within the year so fishery data collected year round have a broader size-at-age modes than a mid-year model approximation can produce; and it could be useful in situations with very high fishing mortality.
 
-= <br />
-<span id="_Toc329693458" class="anchor"><span id="_Toc334088464" class="anchor"></span></span>10. Control File =
+= 10. Control File =
 
 == <span id="_Toc329693459" class="anchor"><span id="_Toc334088465" class="anchor"></span></span>10.1 Overview of Control File ==
 
@@ -1625,7 +1624,7 @@ Terminology:
 |DESCRIPTION
 |Comments and Options
 |-
-|#C comment
+|<pre>#</pre>C comment
 |Comments beginning with #C at top of file will be retained and included in output files
 |
 |-
@@ -2251,6 +2250,7 @@ These 7 parameters are only included in the control file if one of the ageing er
 
 Until a more complete description and examples are developed, here’s the code for creation of the vectors of mean age’ and stddev of age’:
 
+<code>
 for (a=1; a&lt;=nages;a++)
 
 {
@@ -2263,8 +2263,7 @@ age_err(Use_AgeKeyZero,1,a)=r_ages(a)+0.5;
 
 age_err(Use_AgeKeyZero,2,a)=r_ages(a)/age_err_parm(1)*
 
-<blockquote>age_err_parm(4)+1.0e-5;
-</blockquote>
+age_err_parm(4)+1.0e-5;
 }
 
 else
@@ -2280,18 +2279,17 @@ if(r_ages(a)&gt;age_err_parm(1))
 age_err(Use_AgeKeyZero,1,a)=(r_ages(a)+0.5)+
 
 (age_err_parm(2)+temp*(age_err_parm(3)-age_err_parm(2)));
-</blockquote>
 temp=0.0;
 
 if(r_ages(a)&gt;age_err_parm(1))
 
-<blockquote>temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(7)));
+temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(7)));
 
 age_err(Use_AgeKeyZero,2,a)=age_err_parm(5)+temp*(age_err_parm(6)-age_err_parm(5));
-</blockquote>
 }
 
 }
+</code>
 
 The 7 parameters are:
 
@@ -2312,11 +2310,11 @@ Any of the parameters defined above can be made time-varying through linkage to 
 When time-varying growth is used, there are some additional considerations to be aware of:
 
 <ul>
-<li><blockquote><p>Growth deviations propagate into the forecast. The user can select which growth parameters get used during the forecast by setting the end year of the last block. If the last block ends in the model’s endyr, then the grorth parameters in effect during the forecast will revert to the “no-block” baseline level. By setting the end year of the last block to endyr+1, the model will continue the last block’s growth parameter levels throughout the forecast.</p></blockquote></li>
-<li><blockquote><p>The equilibrium benchmark quantities (MSY, F40%, etc.) previously used endyr body size-at-age, which is a disequilibrium vector. There is a capability to specify a range of years over which to average the size-at-age used in the benchmark calculations.</p></blockquote></li>
-<li><blockquote><p>An addition issue occurred in versions prior to 3.20. Its description is retained here, but it was resolved with the growth code modification for version 3.20.</p></blockquote>
+<li><p>Growth deviations propagate into the forecast. The user can select which growth parameters get used during the forecast by setting the end year of the last block. If the last block ends in the model’s endyr, then the grorth parameters in effect during the forecast will revert to the “no-block” baseline level. By setting the end year of the last block to endyr+1, the model will continue the last block’s growth parameter levels throughout the forecast.</p></li>
+<li><p>The equilibrium benchmark quantities (MSY, F40%, etc.) previously used endyr body size-at-age, which is a disequilibrium vector. There is a capability to specify a range of years over which to average the size-at-age used in the benchmark calculations.</p></li>
+<li><p>An addition issue occurred in versions prior to 3.20. Its description is retained here, but it was resolved with the growth code modification for version 3.20.</p>
 <ul>
-<li><blockquote><p>Issue for versions prior to 3.20: When the growth reference ages have A1&gt;0 and A2&lt;999, the effect of time-varying K has a non-intuitive aspect. This occurs because the virtual size at age 0.0 and the actual Linf are calculated annually from the current L1, L2 and K parameters. Because these calculated quantities are outside the age range {A1, A2}, a reduction in K will cause an increase in the calculated size-at-age 0.0 that year. So there is a ripple effect as the block’s growth parameters affect the young cohorts in existence at the time of the change. The workaround for this is to set A1=0 and A2=999. However, this may create another incompatibility because the size-at-age 0.0 cannot be allowed to be negative and should not be allowed to be less than the size of the first population length bin. Therefore, previous use of A1=2 might have implied a virtual size at age 0.0 that was negative (which is ok), but setting A1=0 does not allow the size at age=A1 to be negative.</p></blockquote></li></ul>
+<li><p>Issue for versions prior to 3.20: When the growth reference ages have A1&gt;0 and A2&lt;999, the effect of time-varying K has a non-intuitive aspect. This occurs because the virtual size at age 0.0 and the actual Linf are calculated annually from the current L1, L2 and K parameters. Because these calculated quantities are outside the age range {A1, A2}, a reduction in K will cause an increase in the calculated size-at-age 0.0 that year. So there is a ripple effect as the block’s growth parameters affect the young cohorts in existence at the time of the change. The workaround for this is to set A1=0 and A2=999. However, this may create another incompatibility because the size-at-age 0.0 cannot be allowed to be negative and should not be allowed to be less than the size of the first population length bin. Therefore, previous use of A1=2 might have implied a virtual size at age 0.0 that was negative (which is ok), but setting A1=0 does not allow the size at age=A1 to be negative.</p></li></ul>
 </li></ul>
 
 {|
@@ -2385,29 +2383,29 @@ The spawner-recruitment section starts by specification of the functional relati
 {|
 |3
 |Spawner-recruitment specification. The options are:
-
-1: null
-
-2: Ricker (2 parameters)
-
-3: standard Beverton-Holt (2 parameters)
-
-4: ignore steepness and no bias adjustment. Use this in conjunction with very low emphasis on recruitment deviations to get CAGEAN-like unconstrained recruitment estimates. (2 parameters, but only uses the first one.)
-
-5: Hockey stick (3 parameters) for ln(R0), fraction of virgin SSB at which inflection occurs, and the R level at SSB=0.0.
-
-6: Beverton-Holt with flat-top beyond Bzero (2 parameters)
-
-7: Survivorship function (3 parameters). Suitable for sharks and low fecundity stocks to assure recruits are &lt;= pop production
-
-8: Sheperd (3 parameters)
+|-
+|1: null
+|-
+|2: Ricker (2 parameters)
+|-
+|3: standard Beverton-Holt (2 parameters)
+|-
+|4: ignore steepness and no bias adjustment. Use this in conjunction with very low emphasis on recruitment deviations to get CAGEAN-like unconstrained recruitment estimates. (2 parameters, but only uses the first one.)
+|-
+|5: Hockey stick (3 parameters) for ln(R0), fraction of virgin SSB at which inflection occurs, and the R level at SSB=0.0.
+|-
+|6: Beverton-Holt with flat-top beyond Bzero (2 parameters)
+|-
+|7: Survivorship function (3 parameters). Suitable for sharks and low fecundity stocks to assure recruits are &lt;= pop production
+|-
+|8: Sheperd (3 parameters)
 |}
 
 read the required number of short parameter set-up lines. These parameters are:
 
 {|
-!log(R0)
-!log of virgin recruitment level
+|log(R0)
+|log of virgin recruitment level
 |-
 |steepness
 |steepness of S-R; bound by 0.2 and 1.0 for Beverton-Holt
@@ -2435,9 +2433,9 @@ The recruitment parameters are short parameters, so cannot have the generic bloc
 Then read additional spawner-recruitment conditions:
 
 {|
-|Value
-|Label
-|Description and Options
+!Value
+!Label
+!Description and Options
 |-
 |0
 |SR_env_link
@@ -2447,12 +2445,10 @@ Then read additional spawner-recruitment conditions:
 |SR_env_target
 |This factor determines what aspect of spawner-recruitment is affected by the environmental variable. The options are:
 
-<blockquote>1: annual deviations
+:1. annual deviations
+:2. R0
+:3. steepness
 
-2: R0
-
-3: steepness
-</blockquote>
 If the application needs to compare the environment to annual recruitment deviations, then the preferred option is to transform the environmental variable into an age 0 pre-recruit survey and enter these as a survey with expected value based on selectivity option #31. Use of SR_env_target=1 is discouraged because it interacts with the level of residual recruitment variability and there is no implementation of a bias correction for the variability in recruitment caused by the environmental variable.
 
 If the application is investigating regime shifts, then enter an environmental variable with a time series of zeroes and ones to describe the regime periods, then use SR_env_target of 2 or 3 to adjust the expected level of recruitment according to the regime variable. Note that MSY related quantities will be calculated with the regime in the zero state only. However, the forecast can be responsive to designated regime levels.
@@ -2461,12 +2457,10 @@ If the application is investigating regime shifts, then enter an environmental v
 |Do_recr_dev
 |This selects the way in which recruitment deviations are coded:
 
-<blockquote>0: none (so all recruitments come from S-R curve)
+:0. none (so all recruitments come from S-R curve)
+:1. devvector (previously the only option). Here the deviations are encoded as a dev_vector, so ADMB enforces a sum-to-zero constraint.
+:2. simple deviations. Here the deviations do not have an explicit constraint to sum to zero, although they still should end up having close to a zero sum. The difference in model performance between options (1) and (2) has not been fully explored to date.
 
-1: devvector (previously the only option). Here the deviations are encoded as a dev_vector, so ADMB enforces a sum-to-zero constraint.
-
-2: simple deviations. Here the deviations do not have an explicit constraint to sum to zero, although they still should end up having close to a zero sum. The difference in model performance between options (1) and (2) has not been fully explored to date.
-</blockquote>
 |-
 |1971
 |Main recr devs begin year
@@ -2486,9 +2480,7 @@ If the application is investigating regime shifts, then enter an environmental v
 |-
 |1
 |Advanced Options
-|0: Use default values for advanced options;
-
-1: Read values for the 11 advanced options
+|0: Use default values for advanced options; 1: Read values for the 11 advanced options
 |-
 |COND = 1 Beginning of advanced options
 |-
@@ -2533,7 +2525,7 @@ If the application is investigating regime shifts, then enter an environmental v
 |Period for recruitment cycles
 |-
 |
-|-5
+| -5
 |Min recr dev
 |-
 |
