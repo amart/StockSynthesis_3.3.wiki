@@ -132,7 +132,7 @@ SS begins by reading the file STARTER.SS. Its format and content is as follows. 
 |-
 |'''Typical Value'''
 |-
-|<pre>#</pre>C this is a starter comment
+|<nowiki>#</nowiki>C this is a starter comment
 |-
 |data_file.dat
 |-
@@ -206,7 +206,7 @@ The specification of options for forecasts is contained in the mandatory input f
 |-
 |'''Typical Value'''
 |-
-|<pre>#</pre>C forecast comment
+|<nowiki>#</nowiki>C forecast comment
 |-
 |1
 |-
@@ -311,16 +311,16 @@ With version 3.04, SS adds the capability to read empirical body weight at age f
 
 The format of this input file is:
 
-<pre>#</pre> syntax for optional input file: wtatage.ss
+<nowiki>#</nowiki> syntax for optional input file: wtatage.ss
 
 {|
 !10
-!<pre>#</pre>N rows
+!<nowiki>#</nowiki>N rows
 |-
 |40
-|<pre>#</pre>N ages (equal to MaxAge)
+|<nowiki>#</nowiki>N ages (equal to MaxAge)
 |-
-|<pre>#</pre>Yr
+|<nowiki>#</nowiki>Yr
 |seas
 |-
 |-1971
@@ -447,7 +447,7 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 !'''Typical Value'''
 !'''Description'''
 |-
-|<pre>#</pre>C data using new survey
+|<nowiki>#</nowiki>C data using new survey
 |Data file comment. Must start with #C to be retained then written to top of various output files. These comments can occur anywhere in the data file, but must have #C in columns 1-2.
 |-
 |
@@ -497,11 +497,11 @@ Spawning biomass – metric tons of mature females if eggs/kg = 1 for all weight
 The catch data input has been modified to improve the user flexibility to add/subtract fishing and survey fleets to a model set-up.. The fleet setup input is transposed so each fleet is now a row.
 
 {|
-!<pre>#</pre> Inputs that define the fishing and survey fleets
+!<nowiki>#</nowiki> Inputs that define the fishing and survey fleets
 |-
 |2
 |-
-|<pre>#</pre>Fleet_Type
+|<nowiki>#</nowiki>Fleet_Type
 |-
 |1
 |-
@@ -561,9 +561,9 @@ In addition, it is possible to collapse the number of seasons. So if a season va
 |-
 |
 |-
-|<pre>#</pre>Catches by year, season for every fleet
+|<nowiki>#</nowiki>Catches by year, season for every fleet
 |-
-|<pre>#</pre>Year
+|<nowiki>#</nowiki>Year
 |-
 |1971
 |-
@@ -585,9 +585,9 @@ If a bycatch fleet is used, continuous F (F_method 2) must be used and are exlud
 
 {|
 !16
-!<pre>#</pre>N observations (Need to do manual count and enter N here)
+!<nowiki>#</nowiki>N observations (Need to do manual count and enter N here)
 |-
-|<pre>#</pre>_Fleet/Survey ID Numer
+|<nowiki>#</nowiki>_Fleet/Survey ID Numer
 |Units (0=num; 1=bio; 2=F)
 |-
 |1
@@ -681,19 +681,19 @@ If discard is not a feature of a model specification, then just 2 inputs are nee
 
 {|
 !0
-!<pre>#</pre> N fleets with discard
+!<nowiki>#</nowiki> N fleets with discard
 |-
 |0
-|<pre>#</pre> N discard observations
+|<nowiki>#</nowiki> N discard observations
 |}
 
 If discard is being used, the input syntax is:
 
 {|
 !3
-!<pre>#</pre> N fleets with discard
+!<nowiki>#</nowiki> N fleets with discard
 |-
-|<pre>#</pre>Fleet
+|<nowiki>#</nowiki>Fleet
 |Units
 |-
 |1
@@ -703,9 +703,9 @@ If discard is being used, the input syntax is:
 |2
 |-
 |2
-|<pre>#</pre>N observations
+|<nowiki>#</nowiki>N observations
 |-
-|<pre>#</pre>Year
+|<nowiki>#</nowiki>Year
 |Seas
 |-
 |1980
@@ -747,12 +747,12 @@ This is the overall mean body weight across all selected sizes and ages. This ma
 
 {|
 !2
-!<pre>#</pre>N observations
+!<nowiki>#</nowiki>N observations
 |-
 |30
-|<pre>#</pre>Degrees of freedom for Student’s T distribution used to evaluate mean body weight deviations. (Not conditional, must be here even if no mean body wt observations.)
+|<nowiki>#</nowiki>Degrees of freedom for Student’s T distribution used to evaluate mean body weight deviations. (Not conditional, must be here even if no mean body wt observations.)
 |-
-|<pre>#</pre>Year
+|<nowiki>#</nowiki>Year
 |Seas
 |-
 |1990
@@ -845,7 +845,7 @@ While exploring the performance of models with finer bin structure, a potentiall
 <span id="_Toc329693446" class="anchor"></span>Length Composition
 
 {|
-!<pre>#</pre>Min Tail Compression
+!<nowiki>#</nowiki>Min Tail Compression
 !Contstant added to proportions
 !Combine males &amp; females
 !Compress Bins
@@ -855,13 +855,13 @@ While exploring the performance of models with finer bin structure, a potentiall
 |0.0001
 |0
 |0
-|<pre>#</pre>Fleet 1
+|<nowiki>#</nowiki>Fleet 1
 |-
 |0
 |0.0001
 |0
 |0
-|<pre>#</pre>Fleet 2
+|<nowiki>#</nowiki>Fleet 2
 |}
 
 * Minimum Tail Compression - Compress tails of composition until observed proportion is greater than this value; negative value causes no compression; Advise using no compression if data are very sparse, and especially if the set-up is using agecomp within length bins because of the sparseness of these data
@@ -994,7 +994,7 @@ Here, the capability to create a distribution of age’ (e.g. age with possible 
 </li></ul>
 
 {|
-|<pre>#</pre>Min Tail Compression
+|<nowiki>#</nowiki>Min Tail Compression
 |Constant Added
 |-
 |0
@@ -1087,17 +1087,17 @@ The conditional age’-at-length approach can be used to analyze sex ratio-at-le
 
 0 #_combine males into females at or below this bin number
 
-<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
+<nowiki>#</nowiki> There are 4 females and 8 males in the 25th population length bin
 
 {|
 !1
-!<pre>#</pre>_N_age_bins # so all fish are put into a single &quot;age&quot; bin regardless of their true age
+!<nowiki>#</nowiki>_N_age_bins # so all fish are put into a single &quot;age&quot; bin regardless of their true age
 |-
 |10
-|<pre>#</pre> assigned &quot;age&quot; for this one bin
+|<nowiki>#</nowiki> assigned &quot;age&quot; for this one bin
 |-
 |1
-|<pre>#</pre>_N_ageerror_definitions
+|<nowiki>#</nowiki>_N_ageerror_definitions
 |-
 |10.5
 |10.5
@@ -1106,17 +1106,17 @@ The conditional age’-at-length approach can be used to analyze sex ratio-at-le
 |0.001
 |-
 |1
-|<pre>#</pre>_N_Agecomp_obs
+|<nowiki>#</nowiki>_N_Agecomp_obs
 |-
 |1
-|<pre>#</pre>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
+|<nowiki>#</nowiki>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
 |-
 |0
-|<pre>#</pre>_combine males into females at or below this bin number
+|<nowiki>#</nowiki>_combine males into females at or below this bin number
 |-
-|<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
+|<nowiki>#</nowiki> There are 4 females and 8 males in the 25th population length bin
 |-
-|<pre>#</pre>Yr
+|<nowiki>#</nowiki>Yr
 |Seas
 |-
 |1971
@@ -1127,13 +1127,13 @@ If you have both real age data and sex ratio at length data, then you will need 
 
 {|
 !5
-!<pre>#</pre>_N_age_bins
+!<nowiki>#</nowiki>_N_age_bins
 |-
 |1 2 3 4 5
-|<pre>#</pre> assigned &quot;age&quot; for this one bin
+|<nowiki>#</nowiki> assigned &quot;age&quot; for this one bin
 |-
 |2
-|<pre>#</pre>_N_ageerror_definitions
+|<nowiki>#</nowiki>_N_ageerror_definitions
 |-
 |-1
 |1
@@ -1148,17 +1148,17 @@ If you have both real age data and sex ratio at length data, then you will need 
 |0.001
 |-
 |2
-|<pre>#</pre>_N_Agecomp_obs
+|<nowiki>#</nowiki>_N_Agecomp_obs
 |-
 |1
-|<pre>#</pre>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
+|<nowiki>#</nowiki>_Lbin_method: 1=poplenbins; 2=datalenbins; 3=lengths
 |-
 |0
-|<pre>#</pre>_combine males into females at or below this bin number
+|<nowiki>#</nowiki>_combine males into females at or below this bin number
 |-
-|<pre>#</pre> There are 4 females and 8 males in the 25th population length bin
+|<nowiki>#</nowiki> There are 4 females and 8 males in the 25th population length bin
 |-
-|<pre>#</pre>Yr
+|<nowiki>#</nowiki>Yr
 |Seas
 |-
 |1971
@@ -1196,7 +1196,7 @@ An example observation:
 
 SS accepts input of time series of environmental data. Parameters can be made to be time-varying by making them a function of one of these environmental time series.
 
-<pre>#</pre> Parameter values can be a function of an environmental data series
+<nowiki>#</nowiki> Parameter values can be a function of an environmental data series
 
 {|
 !2
@@ -1239,22 +1239,22 @@ A new feature with SS_v3 is a generalized approach to size composition informati
 
 {|
 !2
-!<pre>#</pre> N WtFreq methods
+!<nowiki>#</nowiki> N WtFreq methods
 |-
 |25 4
-|<pre>#</pre>nbins per method
+|<nowiki>#</nowiki>nbins per method
 |-
 |2 1
-|<pre>#</pre>units per each method (1=biomass; 2=numbers)
+|<nowiki>#</nowiki>units per each method (1=biomass; 2=numbers)
 |-
 |3 2
-|<pre>#</pre>scale per each method ((1=kg; 2=lbs; 3=cm; 4=inches)
+|<nowiki>#</nowiki>scale per each method ((1=kg; 2=lbs; 3=cm; 4=inches)
 |-
 |0.00001 -1
-|<pre>#</pre>mincomp to add to each obs (entry for each method)
+|<nowiki>#</nowiki>mincomp to add to each obs (entry for each method)
 |-
 |40 5
-|<pre>#</pre>N observations per wtFreq method
+|<nowiki>#</nowiki>N observations per wtFreq method
 |}
 
 Then enter the lower edge of the bins for each method. The two row vectors shown below contain the bin definitions for methods 1 and 2 respectively:
@@ -1315,7 +1315,7 @@ Then enter the lower edge of the bins for each method. The two row vectors shown
 An example observation is below. Note that its format is identical to the length composition data, including gender and partition options, except for the addition of the first column to indicate the size frequency method.
 
 {|
-!<pre>#</pre>Method
+!<nowiki>#</nowiki>Method
 !Yr
 !Seas
 !Fleet
@@ -1340,7 +1340,7 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 
 {|
 !1
-!<pre>#</pre>Do_Tags If this value is 0, then omit all entries below
+!<nowiki>#</nowiki>Do_Tags If this value is 0, then omit all entries below
 |-
 |COND =1 All subsequent tag-recapture entries must be omitted if Do_Tags = 0.
 |-
@@ -1357,10 +1357,10 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 |10
 |-
 |
-|<pre>#</pre>Release Data
+|<nowiki>#</nowiki>Release Data
 |-
 |
-|<pre>#</pre>TG
+|<nowiki>#</nowiki>TG
 |-
 |
 |1
@@ -1372,10 +1372,10 @@ The ability to analyze tag-recapture data has been introduced with SS_v3. Each r
 |3
 |-
 |
-|<pre>#</pre>Recapture Data
+|<nowiki>#</nowiki>Recapture Data
 |-
 |
-|<pre>#</pre>TG
+|<nowiki>#</nowiki>TG
 |-
 |
 |1
@@ -1411,7 +1411,7 @@ Stock composition data can be entered in SS as follows:
 
 {|
 !1
-!<pre>#</pre>Do morphcomp (if zero, then do not enter any further input below)
+!<nowiki>#</nowiki>Do morphcomp (if zero, then do not enter any further input below)
 |-
 |COND = 1
 |-
@@ -1425,7 +1425,7 @@ Stock composition data can be entered in SS as follows:
 |0.00001
 |-
 |
-|<pre>#</pre>Year
+|<nowiki>#</nowiki>Year
 |-
 |
 |1980
@@ -1446,7 +1446,7 @@ End of Data
 
 {|
 !'''999'''
-!<pre>#</pre>end of data file marker
+!<nowiki>#</nowiki>end of data file marker
 |}
 
 ==== <span id="_Toc329693456" class="anchor"><span id="_Toc334088462" class="anchor"></span></span>9.3.13 Excluding data ====
@@ -1624,7 +1624,7 @@ Terminology:
 |DESCRIPTION
 |Comments and Options
 |-
-|<pre>#</pre>C comment
+|<nowiki>#</nowiki>C comment
 |Comments beginning with #C at top of file will be retained and included in output files
 |
 |-
@@ -2790,7 +2790,7 @@ So for a setup with 2 fisheries and 2 surveys, the Q setup matrix could be:
 |If any fishery or survey uses random devs or random walk, there is an option to either read detailed input to set up the deviations, or to just read a template
 |-
 |
-|<pre>#</pre>Value
+|<nowiki>#</nowiki>Value
 |Label
 |Description and Options
 |-
@@ -2849,12 +2849,12 @@ SPECIAL: (0/value). This value is used in different ways depending on the contex
 For each fleet and survey, read a definition line for age selectivity. The 4 values to be read are the same as for the size-selectivity. However, the retention value must be set to 0.
 
 {|
-!<pre>#</pre>_size_selex_types
+!<nowiki>#</nowiki>_size_selex_types
 |
 |
 |
 |-
-|<pre>#</pre>_Pattern
+|<nowiki>#</nowiki>_Pattern
 |
 |
 |
@@ -2874,12 +2874,12 @@ For each fleet and survey, read a definition line for age selectivity. The 4 val
 |
 |
 |-
-|<pre>#</pre>_age_selex_types
+|<nowiki>#</nowiki>_age_selex_types
 |
 |
 |
 |-
-|<pre>#</pre>_Pattern
+|<nowiki>#</nowiki>_Pattern
 |
 |
 |
@@ -3299,7 +3299,7 @@ When the nodes are auto-generated, the first node is placed at the size correspo
 When the complete auto-generation is selected, the control.ss_new would look like the table below.
 
 {|
-!<pre>#</pre>_LO
+!<nowiki>#</nowiki>_LO
 !HI
 !INIT
 !PRIOR
@@ -3321,7 +3321,7 @@ maxyr
 stdev
 !Block
 !Block_Fxn
-!<pre>#</pre>Label
+!<nowiki>#</nowiki>Label
 |-
 |0
 |2
@@ -3337,7 +3337,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Code_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Code_Fishery1
 |-
 |-0.001
 |1
@@ -3353,7 +3353,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_GradLo_Fishery1
+|<nowiki>#</nowiki>SizeSpline_GradLo_Fishery1
 |-
 |-1
 |0.001
@@ -3369,7 +3369,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_GradHI_Fishery1
+|<nowiki>#</nowiki>SizeSpline_GradHI_Fishery1
 |-
 |11
 |95
@@ -3385,7 +3385,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Knot1_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Knot1_Fishery1
 |-
 |11
 |95
@@ -3401,7 +3401,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Knot2_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Knot2_Fishery1
 |-
 |11
 |95
@@ -3417,7 +3417,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Knot3_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Knot3_Fishery1
 |-
 |-9
 |7
@@ -3433,7 +3433,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Val_1_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Val_1_Fishery1
 |-
 |-9
 |7
@@ -3449,7 +3449,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Val_1_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Val_1_Fishery1
 |-
 |-9
 |7
@@ -3465,7 +3465,7 @@ stdev
 |0
 |0
 |0
-|<pre>#</pre>SizeSpline_Val_1_Fishery1
+|<nowiki>#</nowiki>SizeSpline_Val_1_Fishery1
 |}
 
 <span id="_Toc308427488" class="anchor"></span>
@@ -3630,7 +3630,7 @@ Note that control.ss_new will write out with custom=1 so it can write all the pa
 
 ==== 10.3.25 Tag Recapture Parameters ====
 
-<pre>#</pre> Tag loss and Tag reporting parameters go next
+<nowiki>#</nowiki> Tag loss and Tag reporting parameters go next
 
 {|
 !VALUE
@@ -3726,37 +3726,37 @@ There are six rows and a value for each Fleet&amp;survey on each row.
 |0
 |0
 |0
-|<pre>#</pre> Survey CV
+|<nowiki>#</nowiki> Survey CV
 |-
 |0
 |0
 |0
 |0
-|<pre>#</pre> Discard stddev
+|<nowiki>#</nowiki> Discard stddev
 |-
 |0
 |0
 |0
 |0
-|<pre>#</pre> Mean bodywt stddev
+|<nowiki>#</nowiki> Mean bodywt stddev
 |-
 |1
 |1
 |1
 |1
-|<pre>#</pre> Length comp
+|<nowiki>#</nowiki> Length comp
 |-
 |1
 |1
 |1
 |1
-|<pre>#</pre> Age comp
+|<nowiki>#</nowiki> Age comp
 |-
 |1
 |1
 |1
 |1
-|<pre>#</pre> Size-at-age
+|<nowiki>#</nowiki> Size-at-age
 |}
 
 Survey CV: The survey input variance (labeled survey CV) is actually the standard deviation of the ln(survey). The variance adjustment is added directly to this standard deviation. Set to 0.0 for no effect. Negative values are OK, but will crash if adjusted value becomes negative.
@@ -3793,11 +3793,11 @@ The reading of the lambda values has been substantially altered with SS_v3. Inst
 
 {|
 !3
-!<pre>#</pre>number of changes to make to default Lambdas (default value is 1.0)
+!<nowiki>#</nowiki>number of changes to make to default Lambdas (default value is 1.0)
 |-
-|<pre>#</pre> Then read that number of lines containing the change info:
+|<nowiki>#</nowiki> Then read that number of lines containing the change info:
 |-
-|<pre>#</pre>Component
+|<nowiki>#</nowiki>Component
 |fleet/survey
 |-
 |1
@@ -3815,39 +3815,39 @@ The codes for component are: 1=surv; 2=disc; 3=mnwt; 4=length; 5=age; 6=SizeFreq
 On output to control.ss_new, the full table is written:
 
 {|
-!<pre>#</pre> lambdas (for info only; columns are phases)
+!<nowiki>#</nowiki> lambdas (for info only; columns are phases)
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
-|<pre>#</pre>
+|<nowiki>#</nowiki>
 |-
 |
 |}
@@ -3907,7 +3907,7 @@ So a complete input looks like:
 
 {|
 !1
-!<pre>#</pre> (0/1) read specs for more stddev reporting
+!<nowiki>#</nowiki> (0/1) read specs for more stddev reporting
 |-
 |COND &gt; 0
 |-
@@ -3926,7 +3926,7 @@ So a complete input looks like:
 
 End Control File
 
-'''''999''''' <pre>#</pre>_end-of-file
+'''''999''''' <nowiki>#</nowiki>_end-of-file
 
 ==== 10.3.29 Time-Varying Parameter Options ====
 
@@ -4242,109 +4242,109 @@ The following quantities are included in the sdreport vector mgmt_quantities, so
 
 Output filename is REBUILD.DAT
 
-<pre>#</pre>Title # various run summary outputs
+<nowiki>#</nowiki>Title # various run summary outputs
 
 SS#_default_rebuild.dat
 
-<pre>#</pre> Number of sexes
+<nowiki>#</nowiki> Number of sexes
 
 2
 
-<pre>#</pre> Age range to consider (minimum age; maximum age)
+<nowiki>#</nowiki> Age range to consider (minimum age; maximum age)
 
 0 40
 
-<pre>#</pre> Number of fleets
+<nowiki>#</nowiki> Number of fleets
 
 1
 
-<pre>#</pre> First year of projection (Yinit)
+<nowiki>#</nowiki> First year of projection (Yinit)
 
 2002
 
-<pre>#</pre> First Year of rebuilding period (Ydecl)
+<nowiki>#</nowiki> First Year of rebuilding period (Ydecl)
 
 1999
 
-<pre>#</pre> Is the maximum age a plus-group (1=Yes;2=No)
+<nowiki>#</nowiki> Is the maximum age a plus-group (1=Yes;2=No)
 
 1
 
-<pre>#</pre>Generate future recruitments using historical recruitments (1) historical recruits/spawner (2) or a stock-recruitment (3)
+<nowiki>#</nowiki>Generate future recruitments using historical recruitments (1) historical recruits/spawner (2) or a stock-recruitment (3)
 
 3
 
-<pre>#</pre> Constant fishing mortality (1) or constant Catch (2) projections
+<nowiki>#</nowiki> Constant fishing mortality (1) or constant Catch (2) projections
 
 1
 
-<pre>#</pre> Fishing mortality based on SPR (1) or actual rate (2)
+<nowiki>#</nowiki> Fishing mortality based on SPR (1) or actual rate (2)
 
 1
 
-<pre>#</pre> Pre-specify the year of recovery (or -1) to ignore
+<nowiki>#</nowiki> Pre-specify the year of recovery (or -1) to ignore
 
 -1
 
-<pre>#</pre> Fecundity-at-age
+<nowiki>#</nowiki> Fecundity-at-age
 
-<pre>#</pre> 0 1 2 3 4 5 6 7 8 9 10 &lt;deleted values&gt;
+<nowiki>#</nowiki> 0 1 2 3 4 5 6 7 8 9 10 &lt;deleted values&gt;
 
 0 0.00159008 0.0128943 &lt;deleted values&gt;
 
-<pre>#</pre>female fecundity; weighted by N in year Y_init across morphs and areas
+<nowiki>#</nowiki>female fecundity; weighted by N in year Y_init across morphs and areas
 
-<pre>#</pre> Age specific selectivity and weight adjusted for discard and discard mortality
+<nowiki>#</nowiki> Age specific selectivity and weight adjusted for discard and discard mortality
 
-<pre>#</pre>selex and wt for gender,fleet: 1 1
-
-0.114191 0.174077 0.245545 &lt;deleted values&gt;
-
-0.0248207 0.0707095 0.157683 &lt;deleted values&gt;
-
-<pre>#</pre>selex and wt for gender,fleet: 2 1
+<nowiki>#</nowiki>selex and wt for gender,fleet: 1 1
 
 0.114191 0.174077 0.245545 &lt;deleted values&gt;
 
 0.0248207 0.0707095 0.157683 &lt;deleted values&gt;
 
-<pre>#</pre> M and current age-structure in year Yinit: 2002
+<nowiki>#</nowiki>selex and wt for gender,fleet: 2 1
 
-<pre>#</pre> gender = 1
+0.114191 0.174077 0.245545 &lt;deleted values&gt;
+
+0.0248207 0.0707095 0.157683 &lt;deleted values&gt;
+
+<nowiki>#</nowiki> M and current age-structure in year Yinit: 2002
+
+<nowiki>#</nowiki> gender = 1
 
 0.1 0.1 0.1 0.1 0.1 &lt;deleted values&gt;
 
 1037.67 696.042 1468.49 &lt;deleted values&gt;
 
-<pre>#</pre> gender = 2
+<nowiki>#</nowiki> gender = 2
 
 0.1 0.1 0.1 0.1 &lt;deleted values
 
 1037.67 696.042 1468.49 &lt;deleted values&gt;
 
-<pre>#</pre> Age-structure at Ydecl= 1999
+<nowiki>#</nowiki> Age-structure at Ydecl= 1999
 
 902.589 668.071 1145.47 537.282 &lt;deleted values&gt;
 
 902.589 668.071 1145.47 537.282 &lt;deleted values&gt;
 
-<pre>#</pre> Year for Tmin Age-structure (set to Ydecl by SS3)
+<nowiki>#</nowiki> Year for Tmin Age-structure (set to Ydecl by SS3)
 
 1999
 
-<pre>#</pre> Number of simulations
+<nowiki>#</nowiki> Number of simulations
 
 1000
 
-<pre>#</pre> recruitment and biomass
+<nowiki>#</nowiki> recruitment and biomass
 
-<pre>#</pre> Number of historical assessment years
+<nowiki>#</nowiki> Number of historical assessment years
 
 93
 
-<pre>#</pre> Historical data
+<nowiki>#</nowiki> Historical data
 
-<pre>#</pre> year recruitment spawner in B0 in R project in R/S project
+<nowiki>#</nowiki> year recruitment spawner in B0 in R project in R/S project
 
 1910 1911 1912 1913 1914 1915 1916 1917 1918 1919 &lt;deleted values&gt; 2001 2002 #years (with first value representing R0)
 
@@ -4358,135 +4358,135 @@ SS#_default_rebuild.dat
 
 0 1 1 1 1 1 1 &lt;deleted values&gt; 1 1 0 0 0 # in R/S project
 
-<pre>#</pre> Number of years with pre-specified catches
+<nowiki>#</nowiki> Number of years with pre-specified catches
 
 0
 
-<pre>#</pre> catches for years with pre-specified catches go next
+<nowiki>#</nowiki> catches for years with pre-specified catches go next
 
-<pre>#</pre> Number of future recruitments to override
+<nowiki>#</nowiki> Number of future recruitments to override
 
 0
 
-<pre>#</pre> Process for overiding (-1 for average otherwise index in data list)
+<nowiki>#</nowiki> Process for overiding (-1 for average otherwise index in data list)
 
-<pre>#</pre> Which probability to product detailed results for (1=0.5; 2=0.6; etc.)
+<nowiki>#</nowiki> Which probability to product detailed results for (1=0.5; 2=0.6; etc.)
 
 3
 
-<pre>#</pre> Steepness sigma-R Auto-correlation
+<nowiki>#</nowiki> Steepness sigma-R Auto-correlation
 
 0.371059 0.5 0
 
-<pre>#</pre> Target SPR rate (FMSY Proxy); manually change to SPR_MSY if not using SPR_target
+<nowiki>#</nowiki> Target SPR rate (FMSY Proxy); manually change to SPR_MSY if not using SPR_target
 
 0.5
 
-<pre>#</pre> Target SPR information: Use (1=Yes) and power
+<nowiki>#</nowiki> Target SPR information: Use (1=Yes) and power
 
 0 20
 
-<pre>#</pre> Discount rate (for cumulative catch)
+<nowiki>#</nowiki> Discount rate (for cumulative catch)
 
 0.1
 
-<pre>#</pre> Truncate the series when 0.4B0 is reached (1=Yes)
+<nowiki>#</nowiki> Truncate the series when 0.4B0 is reached (1=Yes)
 
 0
 
-<pre>#</pre> Set F to FMSY once 0.4B0 is reached (1=Yes)
+<nowiki>#</nowiki> Set F to FMSY once 0.4B0 is reached (1=Yes)
 
 0
 
-<pre>#</pre> Percentage of FMSY which defines Ftarget
+<nowiki>#</nowiki> Percentage of FMSY which defines Ftarget
 
 0.75
 
-<pre>#</pre> Maximum possible F for projection (-1 to set to FMSY)
+<nowiki>#</nowiki> Maximum possible F for projection (-1 to set to FMSY)
 
 -1
 
-<pre>#</pre> Conduct MacCall transition policy (1=Yes)
+<nowiki>#</nowiki> Conduct MacCall transition policy (1=Yes)
 
 0
 
-<pre>#</pre> Defintion of recovery (1=now only;2=now or before)
+<nowiki>#</nowiki> Defintion of recovery (1=now only;2=now or before)
 
 2
 
-<pre>#</pre> Results for rec probs by Tmax (1) or 0.5 prob for various Ttargets (2)
+<nowiki>#</nowiki> Results for rec probs by Tmax (1) or 0.5 prob for various Ttargets (2)
 
 1
 
-<pre>#</pre> Definition of the 40-10 rule
+<nowiki>#</nowiki> Definition of the 40-10 rule
 
 10 40
 
-<pre>#</pre> Produce the risk-reward plots (1=Yes)
+<nowiki>#</nowiki> Produce the risk-reward plots (1=Yes)
 
 0
 
-<pre>#</pre> Calculate coefficients of variation (1=Yes)
+<nowiki>#</nowiki> Calculate coefficients of variation (1=Yes)
 
 0
 
-<pre>#</pre> Number of replicates to use
+<nowiki>#</nowiki> Number of replicates to use
 
 10
 
-<pre>#</pre> Random number seed
+<nowiki>#</nowiki> Random number seed
 
 -99004
 
-<pre>#</pre> Conduct projections for multiple starting values (0=No;else yes)
+<nowiki>#</nowiki> Conduct projections for multiple starting values (0=No;else yes)
 
 0
 
-<pre>#</pre> File with multiple parameter vectors
+<nowiki>#</nowiki> File with multiple parameter vectors
 
 rebuild.ss3
 
-<pre>#</pre> Number of parameter vectors: value is placeholder only, user needs to change it
+<nowiki>#</nowiki> Number of parameter vectors: value is placeholder only, user needs to change it
 
 1
 
-<pre>#</pre> User-specific projection (1=Yes); Output replaced (1-&gt;9)
+<nowiki>#</nowiki> User-specific projection (1=Yes); Output replaced (1-&gt;9)
 
 0 5 0 0.1
 
-<pre>#</pre> Catches and Fs (Year; 1/2/3 (F or C or SPR); value); Final row is -1
+<nowiki>#</nowiki> Catches and Fs (Year; 1/2/3 (F or C or SPR); value); Final row is -1
 
 2002 1 1
 
 -1 -1 -1
 
-<pre>#</pre> Split of Fs
+<nowiki>#</nowiki> Split of Fs
 
 2002 0.6
 
 -1 99
 
-<pre>#</pre> Time varying weight-at-age (1=Yes;0=No)
+<nowiki>#</nowiki> Time varying weight-at-age (1=Yes;0=No)
 
 0
 
-<pre>#</pre> File with time series of weight-at-age data
+<nowiki>#</nowiki> File with time series of weight-at-age data
 
 none
 
-<pre>#</pre> Use bisection (0) or linear interpolation (1)
+<nowiki>#</nowiki> Use bisection (0) or linear interpolation (1)
 
 1
 
-<pre>#</pre> Target Depletion
+<nowiki>#</nowiki> Target Depletion
 
 0.4
 
-<pre>#</pre> Project with Historical recruitments when computing Tmin (1=Yes)
+<nowiki>#</nowiki> Project with Historical recruitments when computing Tmin (1=Yes)
 
 0
 
-<pre>#</pre> CV of implementation error
+<nowiki>#</nowiki> CV of implementation error
 
 0
 
@@ -5476,9 +5476,9 @@ All of the files below are ''*.ss_new'' files as output by SS.
 
 == 17.1 STARTER.SS ==
 
-<pre>#</pre>V3.23b
+<nowiki>#</nowiki>V3.23b
 
-<pre>#</pre>C starter comment here
+<nowiki>#</nowiki>C starter comment here
 
 simple.dat
 
@@ -5516,7 +5516,7 @@ simple.ctl
 
 0 # N individual STD years
 
-<pre>#</pre>vector of year values
+<nowiki>#</nowiki>vector of year values
 
 0.0001 # final convergence criteria (e.g. 1.0e-04)
 
@@ -5562,11 +5562,11 @@ etc.
 
 == <span id="_Toc329693533" class="anchor"><span id="_Toc334088546" class="anchor"></span></span>17.4 FORECAST.SS ==
 
-<pre>#</pre>V3.23b
+<nowiki>#</nowiki>V3.23b
 
-<pre>#</pre>C generic forecast file
+<nowiki>#</nowiki>C generic forecast file
 
-<pre>#</pre> for all year entries except rebuilder; enter either: actual year, -999 for styr, 0 for endyr, neg number for rel. endyr
+<nowiki>#</nowiki> for all year entries except rebuilder; enter either: actual year, -999 for styr, 0 for endyr, neg number for rel. endyr
 
 1 # Benchmarks: 0=skip; 1=calc F_spr,F_btgt,F_msy
 
@@ -5576,15 +5576,15 @@ etc.
 
 0.342 # Biomass target (e.g. 0.40)
 
-<pre>#</pre>_Bmark_years: beg_bio, end_bio, beg_selex, end_selex, beg_relF, end_relF (enter actual year, or values of 0 or -integer to be rel. endyr)
+<nowiki>#</nowiki>_Bmark_years: beg_bio, end_bio, beg_selex, end_selex, beg_relF, end_relF (enter actual year, or values of 0 or -integer to be rel. endyr)
 
 0 0 0 0 0 0
 
-<pre>#</pre> 2001 2001 2001 2001 2001 2001 # after processing
+<nowiki>#</nowiki> 2001 2001 2001 2001 2001 2001 # after processing
 
 1 #Bmark_relF_Basis: 1 = use year range; 2 = set relF same as forecast below
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 1 # Forecast: 0=none; 1=F(SPR); 2=F(MSY) 3=F(Btgt); 4=Ave F (uses first-last relF yrs); 5=input annual F scalar
 
@@ -5592,11 +5592,11 @@ etc.
 
 0.2 # F scalar (only used for Do_Forecast==5)
 
-<pre>#</pre>_Fcast_years: beg_selex, end_selex, beg_relF, end_relF (enter actual year, or values of 0 or -integer to be rel. endyr)
+<nowiki>#</nowiki>_Fcast_years: beg_selex, end_selex, beg_relF, end_relF (enter actual year, or values of 0 or -integer to be rel. endyr)
 
 0 0 -10 0
 
-<pre>#</pre> 2001 2001 1991 2001 # after processing
+<nowiki>#</nowiki> 2001 2001 1991 2001 # after processing
 
 1 # Control rule method (1=catch=f(SSB) west coast; 2=F=f(SSB) )
 
@@ -5628,99 +5628,99 @@ etc.
 
 1 # fleet relative F: 1=use first-last alloc year; 2=read seas(row) x fleet(col) below
 
-<pre>#</pre> Note that fleet allocation is used directly as average F if Do_Forecast=4
+<nowiki>#</nowiki> Note that fleet allocation is used directly as average F if Do_Forecast=4
 
 2 # basis for fcast catch tuning and for fcast catch caps and allocation (2=deadbio; 3=retainbio; 5=deadnum; 6=retainnum)
 
-<pre>#</pre> Conditional input if relative F choice = 2
+<nowiki>#</nowiki> Conditional input if relative F choice = 2
 
-<pre>#</pre> Fleet relative F: rows are seasons, columns are fleets
+<nowiki>#</nowiki> Fleet relative F: rows are seasons, columns are fleets
 
-<pre>#</pre>_Fleet: FISHERY1
+<nowiki>#</nowiki>_Fleet: FISHERY1
 
-<pre>#</pre> 1
+<nowiki>#</nowiki> 1
 
-<pre>#</pre> max totalcatch by fleet (-1 to have no max) must enter value for each fleet
-
--1
-
-<pre>#</pre> max totalcatch by area (-1 to have no max); must enter value for each fleet
+<nowiki>#</nowiki> max totalcatch by fleet (-1 to have no max) must enter value for each fleet
 
 -1
 
-<pre>#</pre> fleet assignment to allocation group (enter group ID# for each fleet, 0 for not included in an alloc group)
+<nowiki>#</nowiki> max totalcatch by area (-1 to have no max); must enter value for each fleet
+
+-1
+
+<nowiki>#</nowiki> fleet assignment to allocation group (enter group ID# for each fleet, 0 for not included in an alloc group)
 
 0
 
-<pre>#</pre>_Conditional on &gt;1 allocation group
+<nowiki>#</nowiki>_Conditional on &gt;1 allocation group
 
-<pre>#</pre> allocation fraction for each of: 0 allocation groups
+<nowiki>#</nowiki> allocation fraction for each of: 0 allocation groups
 
-<pre>#</pre> no allocation groups
+<nowiki>#</nowiki> no allocation groups
 
 0 # Number of forecast catch levels to input (else calc catch from forecast F)
 
 2 # basis for input Fcast catch: 2=dead catch; 3=retained catch; 99=input Hrate(F) (units are from fleetunits; note new codes in SSV3.20)
 
-<pre>#</pre> Input fixed catch values
+<nowiki>#</nowiki> Input fixed catch values
 
-<pre>#</pre>Year Seas Fleet Catch(or_F)
+<nowiki>#</nowiki>Year Seas Fleet Catch(or_F)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 999 # verify end of input
 
 == <span id="_Toc329693534" class="anchor"><span id="_Toc334088547" class="anchor"></span></span>17.5 CONTROL FILE ==
 
-<pre>#</pre>V3.23b
+<nowiki>#</nowiki>V3.23b
 
-<pre>#</pre>C growth parameters are estimated
+<nowiki>#</nowiki>C growth parameters are estimated
 
-<pre>#</pre>C spawner-recruitment bias adjustment Not tuned For optimality
+<nowiki>#</nowiki>C spawner-recruitment bias adjustment Not tuned For optimality
 
-<pre>#</pre>_data_and_control_files: simple.dat // simple.ctl
+<nowiki>#</nowiki>_data_and_control_files: simple.dat // simple.ctl
 
-<pre>#</pre>_SS-V3.21d-safe;_06/09/2011;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_10
+<nowiki>#</nowiki>_SS-V3.21d-safe;_06/09/2011;_Stock_Synthesis_by_Richard_Methot_(NOAA)_using_ADMB_10
 
 1 #_N_Growth_Patterns
 
 1 #_N_Morphs_Within_GrowthPattern
 
-<pre>#</pre>_Cond 1 #_Morph_between/within_stdev_ratio (no read if N_morphs=1)
+<nowiki>#</nowiki>_Cond 1 #_Morph_between/within_stdev_ratio (no read if N_morphs=1)
 
-<pre>#</pre>_Cond 1 #vector_Morphdist_(-1_in_first_val_gives_normal_approx)
+<nowiki>#</nowiki>_Cond 1 #vector_Morphdist_(-1_in_first_val_gives_normal_approx)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond 0 # N recruitment designs goes here if N_GP*nseas*area&gt;1
+<nowiki>#</nowiki>_Cond 0 # N recruitment designs goes here if N_GP*nseas*area&gt;1
 
-<pre>#</pre>_Cond 0 # placeholder for recruitment interaction request
+<nowiki>#</nowiki>_Cond 0 # placeholder for recruitment interaction request
 
-<pre>#</pre>_Cond 1 1 1 # example recruitment design element for GP=1, seas=1, area=1
+<nowiki>#</nowiki>_Cond 1 1 1 # example recruitment design element for GP=1, seas=1, area=1
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond 0 # N_movement_definitions goes here if N_areas &gt; 1
+<nowiki>#</nowiki>_Cond 0 # N_movement_definitions goes here if N_areas &gt; 1
 
-<pre>#</pre>_Cond 1.0 # first age that moves (real age at begin of season, not integer) also cond on do_migration&gt;0
+<nowiki>#</nowiki>_Cond 1.0 # first age that moves (real age at begin of season, not integer) also cond on do_migration&gt;0
 
-<pre>#</pre>_Cond 1 1 1 2 4 10 # example move definition for seas=1, morph=1, source=1 dest=2, age1=4, age2=10
+<nowiki>#</nowiki>_Cond 1 1 1 2 4 10 # example move definition for seas=1, morph=1, source=1 dest=2, age1=4, age2=10
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 #_Nblock_Patterns
 
-<pre>#</pre>_Cond 0 #_blocks_per_pattern
+<nowiki>#</nowiki>_Cond 0 #_blocks_per_pattern
 
-<pre>#</pre> begin and end years of blocks
+<nowiki>#</nowiki> begin and end years of blocks
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0.5 #_fracfemale
 
 0 #_natM_type:_0=1Parm; 1=N_breakpoints;_2=Lorenzen;_3=agespecific;_4=agespec_withseasinterpolate
 
-<pre>#</pre>_no additional input for selected M option; read 1P per morph
+<nowiki>#</nowiki>_no additional input for selected M option; read 1P per morph
 
 1 # GrowthModel: 1=vonBert with L1&amp;L2; 2=Richards with L1&amp;L2; 3=not implemented; 4=not implemented
 
@@ -5734,7 +5734,7 @@ etc.
 
 1 #_maturity_option: 1=length logistic; 2=age logistic; 3=read age-maturity matrix by growth_pattern; 4=read age-fecundity; 5=read fec and wt from wtatage.ss
 
-<pre>#</pre>_placeholder for empirical age-maturity by growth pattern
+<nowiki>#</nowiki>_placeholder for empirical age-maturity by growth pattern
 
 1 #_First_Mature_Age
 
@@ -5746,11 +5746,11 @@ etc.
 
 2 #_env/block/dev_adjust_method (1=standard; 2=logistic transform keeps in base parm bounds; 3=standard w/ no bound check)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_growth_parms
+<nowiki>#</nowiki>_growth_parms
 
-<pre>#</pre>_LO HI INIT PRIOR PR_type SD PHASE env-var use_dev dev_minyr dev_maxyr dev_stddev Block Block_Fxn
+<nowiki>#</nowiki>_LO HI INIT PRIOR PR_type SD PHASE env-var use_dev dev_minyr dev_maxyr dev_stddev Block Block_Fxn
 
 0.05 0.15 0.1 0.1 -1 0.8 -3 0 0 0 0 0 0 0 # NatM_p_1_Fem_GP_1
 
@@ -5800,39 +5800,39 @@ etc.
 
 0 0 0 0 -1 0 -4 0 0 0 0 0 0 0 # CohortGrowDev
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond 0 #custom_MG-env_setup (0/1)
+<nowiki>#</nowiki>_Cond 0 #custom_MG-env_setup (0/1)
 
-<pre>#</pre>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no MG-environ parameters
+<nowiki>#</nowiki>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no MG-environ parameters
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond 0 #custom_MG-block_setup (0/1)
+<nowiki>#</nowiki>_Cond 0 #custom_MG-block_setup (0/1)
 
-<pre>#</pre>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no MG-block parameters
+<nowiki>#</nowiki>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no MG-block parameters
 
-<pre>#</pre>_Cond No MG parm trends
+<nowiki>#</nowiki>_Cond No MG parm trends
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_seasonal_effects_on_biology_parms
+<nowiki>#</nowiki>_seasonal_effects_on_biology_parms
 
 0 0 0 0 0 0 0 0 0 0 #_femwtlen1,femwtlen2,mat1,mat2,fec1,fec2,Malewtlen1,malewtlen2,L1,K
 
-<pre>#</pre>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no seasonal MG parameters
+<nowiki>#</nowiki>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no seasonal MG parameters
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond -4 #_MGparm_Dev_Phase
+<nowiki>#</nowiki>_Cond -4 #_MGparm_Dev_Phase
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Spawner-Recruitment
+<nowiki>#</nowiki>_Spawner-Recruitment
 
 3 #_SR_function: 2=Ricker; 3=std_B-H; 4=SCAA; 5=Hockey; 6=B-H_flattop; 7=survival_3Parm
 
-<pre>#</pre>_LO HI INIT PRIOR PR_type SD PHASE
+<nowiki>#</nowiki>_LO HI INIT PRIOR PR_type SD PHASE
 
 3 31 8.81544 10.3 -1 10 1 # SR_LN(R0)
 
@@ -5886,125 +5886,125 @@ etc.
 
 0 #_read_recdevs
 
-<pre>#</pre>_end of advanced SR options
+<nowiki>#</nowiki>_end of advanced SR options
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_placeholder for full parameter lines for recruitment cycles
+<nowiki>#</nowiki>_placeholder for full parameter lines for recruitment cycles
 
-<pre>#</pre> read specified recr devs
+<nowiki>#</nowiki> read specified recr devs
 
-<pre>#</pre>_Yr Input_value
+<nowiki>#</nowiki>_Yr Input_value
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre> all recruitment deviations
+<nowiki>#</nowiki> all recruitment deviations
 
-<pre>#</pre>DisplayOnly 0.127813 <pre>#</pre> Main_RecrDev_1971
+<nowiki>#</nowiki>DisplayOnly 0.127813 <nowiki>#</nowiki> Main_RecrDev_1971
 
-<pre>#</pre>DisplayOnly -0.0629072 <pre>#</pre> Main_RecrDev_1972
+<nowiki>#</nowiki>DisplayOnly -0.0629072 <nowiki>#</nowiki> Main_RecrDev_1972
 
-<pre>#</pre>DisplayOnly 0.0999946 <pre>#</pre> Main_RecrDev_1973
+<nowiki>#</nowiki>DisplayOnly 0.0999946 <nowiki>#</nowiki> Main_RecrDev_1973
 
-<pre>#</pre>DisplayOnly -0.173914 <pre>#</pre> Main_RecrDev_1974
+<nowiki>#</nowiki>DisplayOnly -0.173914 <nowiki>#</nowiki> Main_RecrDev_1974
 
-<pre>#</pre>DisplayOnly 0.0306906 <pre>#</pre> Main_RecrDev_1975
+<nowiki>#</nowiki>DisplayOnly 0.0306906 <nowiki>#</nowiki> Main_RecrDev_1975
 
-<pre>#</pre>DisplayOnly 0.714754 <pre>#</pre> Main_RecrDev_1976
+<nowiki>#</nowiki>DisplayOnly 0.714754 <nowiki>#</nowiki> Main_RecrDev_1976
 
-<pre>#</pre>DisplayOnly -0.0229372 <pre>#</pre> Main_RecrDev_1977
+<nowiki>#</nowiki>DisplayOnly -0.0229372 <nowiki>#</nowiki> Main_RecrDev_1977
 
-<pre>#</pre>DisplayOnly 0.00347081 <pre>#</pre> Main_RecrDev_1978
+<nowiki>#</nowiki>DisplayOnly 0.00347081 <nowiki>#</nowiki> Main_RecrDev_1978
 
-<pre>#</pre>DisplayOnly 0.260891 <pre>#</pre> Main_RecrDev_1979
+<nowiki>#</nowiki>DisplayOnly 0.260891 <nowiki>#</nowiki> Main_RecrDev_1979
 
-<pre>#</pre>DisplayOnly 0.173281 <pre>#</pre> Main_RecrDev_1980
+<nowiki>#</nowiki>DisplayOnly 0.173281 <nowiki>#</nowiki> Main_RecrDev_1980
 
-<pre>#</pre>DisplayOnly 0.0891999 <pre>#</pre> Main_RecrDev_1981
+<nowiki>#</nowiki>DisplayOnly 0.0891999 <nowiki>#</nowiki> Main_RecrDev_1981
 
-<pre>#</pre>DisplayOnly -0.227374 <pre>#</pre> Main_RecrDev_1982
+<nowiki>#</nowiki>DisplayOnly -0.227374 <nowiki>#</nowiki> Main_RecrDev_1982
 
-<pre>#</pre>DisplayOnly -0.440643 <pre>#</pre> Main_RecrDev_1983
+<nowiki>#</nowiki>DisplayOnly -0.440643 <nowiki>#</nowiki> Main_RecrDev_1983
 
-<pre>#</pre>DisplayOnly -0.312905 <pre>#</pre> Main_RecrDev_1984
+<nowiki>#</nowiki>DisplayOnly -0.312905 <nowiki>#</nowiki> Main_RecrDev_1984
 
-<pre>#</pre>DisplayOnly 0.391936 <pre>#</pre> Main_RecrDev_1985
+<nowiki>#</nowiki>DisplayOnly 0.391936 <nowiki>#</nowiki> Main_RecrDev_1985
 
-<pre>#</pre>DisplayOnly 0.551136 <pre>#</pre> Main_RecrDev_1986
+<nowiki>#</nowiki>DisplayOnly 0.551136 <nowiki>#</nowiki> Main_RecrDev_1986
 
-<pre>#</pre>DisplayOnly 0.218287 <pre>#</pre> Main_RecrDev_1987
+<nowiki>#</nowiki>DisplayOnly 0.218287 <nowiki>#</nowiki> Main_RecrDev_1987
 
-<pre>#</pre>DisplayOnly 0.15476 <pre>#</pre> Main_RecrDev_1988
+<nowiki>#</nowiki>DisplayOnly 0.15476 <nowiki>#</nowiki> Main_RecrDev_1988
 
-<pre>#</pre>DisplayOnly -0.384699 <pre>#</pre> Main_RecrDev_1989
+<nowiki>#</nowiki>DisplayOnly -0.384699 <nowiki>#</nowiki> Main_RecrDev_1989
 
-<pre>#</pre>DisplayOnly 0.596713 <pre>#</pre> Main_RecrDev_1990
+<nowiki>#</nowiki>DisplayOnly 0.596713 <nowiki>#</nowiki> Main_RecrDev_1990
 
-<pre>#</pre>DisplayOnly -0.68218 <pre>#</pre> Main_RecrDev_1991
+<nowiki>#</nowiki>DisplayOnly -0.68218 <nowiki>#</nowiki> Main_RecrDev_1991
 
-<pre>#</pre>DisplayOnly -0.273103 <pre>#</pre> Main_RecrDev_1992
+<nowiki>#</nowiki>DisplayOnly -0.273103 <nowiki>#</nowiki> Main_RecrDev_1992
 
-<pre>#</pre>DisplayOnly -0.829262 <pre>#</pre> Main_RecrDev_1993
+<nowiki>#</nowiki>DisplayOnly -0.829262 <nowiki>#</nowiki> Main_RecrDev_1993
 
-<pre>#</pre>DisplayOnly 0.365425 <pre>#</pre> Main_RecrDev_1994
+<nowiki>#</nowiki>DisplayOnly 0.365425 <nowiki>#</nowiki> Main_RecrDev_1994
 
-<pre>#</pre>DisplayOnly -0.604348 <pre>#</pre> Main_RecrDev_1995
+<nowiki>#</nowiki>DisplayOnly -0.604348 <nowiki>#</nowiki> Main_RecrDev_1995
 
-<pre>#</pre>DisplayOnly 0.455566 <pre>#</pre> Main_RecrDev_1996
+<nowiki>#</nowiki>DisplayOnly 0.455566 <nowiki>#</nowiki> Main_RecrDev_1996
 
-<pre>#</pre>DisplayOnly 1.11144 <pre>#</pre> Main_RecrDev_1997
+<nowiki>#</nowiki>DisplayOnly 1.11144 <nowiki>#</nowiki> Main_RecrDev_1997
 
-<pre>#</pre>DisplayOnly -0.545922 <pre>#</pre> Main_RecrDev_1998
+<nowiki>#</nowiki>DisplayOnly -0.545922 <nowiki>#</nowiki> Main_RecrDev_1998
 
-<pre>#</pre>DisplayOnly -0.65609 <pre>#</pre> Main_RecrDev_1999
+<nowiki>#</nowiki>DisplayOnly -0.65609 <nowiki>#</nowiki> Main_RecrDev_1999
 
-<pre>#</pre>DisplayOnly 0.172111 <pre>#</pre> Main_RecrDev_2000
+<nowiki>#</nowiki>DisplayOnly 0.172111 <nowiki>#</nowiki> Main_RecrDev_2000
 
-<pre>#</pre>DisplayOnly -0.301188 <pre>#</pre> Main_RecrDev_2001
+<nowiki>#</nowiki>DisplayOnly -0.301188 <nowiki>#</nowiki> Main_RecrDev_2001
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2002
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2002
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2003
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2003
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2004
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2004
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2005
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2005
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2006
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2006
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2007
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2007
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2008
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2008
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2009
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2009
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2010
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2010
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> ForeRecr_2011
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> ForeRecr_2011
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2002
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2002
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2003
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2003
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2004
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2004
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2005
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2005
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2006
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2006
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2007
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2007
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2008
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2008
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2009
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2009
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2010
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2010
 
-<pre>#</pre>DisplayOnly 0 <pre>#</pre> Impl_err_2011
+<nowiki>#</nowiki>DisplayOnly 0 <nowiki>#</nowiki> Impl_err_2011
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>Fishing Mortality info
+<nowiki>#</nowiki>Fishing Mortality info
 
 0.3 # F ballpark for tuning early phases
 
@@ -6014,29 +6014,29 @@ etc.
 
 2.9 # max F or harvest rate, depends on F_Method
 
-<pre>#</pre> no additional F input needed for Fmethod 1
+<nowiki>#</nowiki> no additional F input needed for Fmethod 1
 
-<pre>#</pre> if Fmethod=2; read overall start F value; overall phase; N detailed inputs to read
+<nowiki>#</nowiki> if Fmethod=2; read overall start F value; overall phase; N detailed inputs to read
 
-<pre>#</pre> if Fmethod=3; read N iterations for tuning for Fmethod 3
+<nowiki>#</nowiki> if Fmethod=3; read N iterations for tuning for Fmethod 3
 
 4 # N iterations for tuning F in hybrid method (recommend 3 to 7)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_initial_F_parms
+<nowiki>#</nowiki>_initial_F_parms
 
-<pre>#</pre>_LO HI INIT PRIOR PR_type SD PHASE
+<nowiki>#</nowiki>_LO HI INIT PRIOR PR_type SD PHASE
 
 0 1 0 0.01 0 99 -1 # InitF_1FISHERY1
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Q_setup
+<nowiki>#</nowiki>_Q_setup
 
-<pre>#</pre> Q_type options: &lt;0=mirror, 0=median_float, 1=mean_float, 2=parameter, 3=parm_w_random_dev, 4=parm_w_randwalk, 5=mean_unbiased_float_assign_to_parm
+<nowiki>#</nowiki> Q_type options: &lt;0=mirror, 0=median_float, 1=mean_float, 2=parameter, 3=parm_w_random_dev, 4=parm_w_randwalk, 5=mean_unbiased_float_assign_to_parm
 
-<pre>#</pre>_Den-dep env-var extra_se Q_type
+<nowiki>#</nowiki>_Den-dep env-var extra_se Q_type
 
 0 0 0 0 # 1 FISHERY1
 
@@ -6044,13 +6044,13 @@ etc.
 
 0 0 0 2 # 3 SURVEY2
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_Cond 0 #_If q has random component, then 0=read one parm for each fleet with random q; 1=read a parm for each year of index
+<nowiki>#</nowiki>_Cond 0 #_If q has random component, then 0=read one parm for each fleet with random q; 1=read a parm for each year of index
 
-<pre>#</pre>_Q_parms(if_any)
+<nowiki>#</nowiki>_Q_parms(if_any)
 
-<pre>#</pre> LO HI INIT PRIOR PR_type SD PHASE
+<nowiki>#</nowiki> LO HI INIT PRIOR PR_type SD PHASE
 
 0 0.5 0 0.05 1 0 -4 # Q_extraSD_2_SURVEY1
 
@@ -6058,11 +6058,11 @@ etc.
 
 -7 5 -6.62828 0 -1 1 1 # Q_base_3_SURVEY2
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_size_selex_types
+<nowiki>#</nowiki>_size_selex_types
 
-<pre>#</pre>_Pattern Discard Male Special
+<nowiki>#</nowiki>_Pattern Discard Male Special
 
 1 0 0 0 # 1 FISHERY1
 
@@ -6070,11 +6070,11 @@ etc.
 
 0 0 0 0 # 3 SURVEY2
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>_age_selex_types
+<nowiki>#</nowiki>_age_selex_types
 
-<pre>#</pre>_Pattern ___ Male Special
+<nowiki>#</nowiki>_Pattern ___ Male Special
 
 11 0 0 0 # 1 FISHERY1
 
@@ -6082,7 +6082,7 @@ etc.
 
 11 0 0 0 # 3 SURVEY2
 
-<pre>#</pre>_LO HI INIT PRIOR PR_type SD PHASE env-var use_dev dev_minyr dev_maxyr dev_stddev Block Block_Fxn
+<nowiki>#</nowiki>_LO HI INIT PRIOR PR_type SD PHASE env-var use_dev dev_minyr dev_maxyr dev_stddev Block Block_Fxn
 
 19 80 53.6526 50 1 0.01 2 0 0 0 0 0 0 0 # SizeSel_1P_1_FISHERY1
 
@@ -6104,33 +6104,33 @@ etc.
 
 0 40 0 6 -1 99 -1 0 0 0 0 0 0 0 # AgeSel_3P_2_SURVEY2
 
-<pre>#</pre>_Cond 0 #_custom_sel-env_setup (0/1)
+<nowiki>#</nowiki>_Cond 0 #_custom_sel-env_setup (0/1)
 
-<pre>#</pre>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no enviro fxns
+<nowiki>#</nowiki>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no enviro fxns
 
-<pre>#</pre>_Cond 0 #_custom_sel-blk_setup (0/1)
+<nowiki>#</nowiki>_Cond 0 #_custom_sel-blk_setup (0/1)
 
-<pre>#</pre>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no block usage
+<nowiki>#</nowiki>_Cond -2 2 0 0 -1 99 -2 #_placeholder when no block usage
 
-<pre>#</pre>_Cond No selex parm trends
+<nowiki>#</nowiki>_Cond No selex parm trends
 
-<pre>#</pre>_Cond -4 # placeholder for selparm_Dev_Phase
+<nowiki>#</nowiki>_Cond -4 # placeholder for selparm_Dev_Phase
 
-<pre>#</pre>_Cond 0 #_env/block/dev_adjust_method (1=standard; 2=logistic trans to keep in base parm bounds; 3=standard w/ no bound check)
+<nowiki>#</nowiki>_Cond 0 #_env/block/dev_adjust_method (1=standard; 2=logistic trans to keep in base parm bounds; 3=standard w/ no bound check)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre> Tag loss and Tag reporting parameters go next
+<nowiki>#</nowiki> Tag loss and Tag reporting parameters go next
 
 0 # TG_custom: 0=no read; 1=read if tags exist
 
-<pre>#</pre>_Cond -6 6 1 1 2 0.01 -4 0 0 0 0 0 0 0 #_placeholder if no parameters
+<nowiki>#</nowiki>_Cond -6 6 1 1 2 0.01 -4 0 0 0 0 0 0 0 #_placeholder if no parameters
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 1 #_Variance_adjustments_to_input_values
 
-<pre>#</pre>_fleet: 1 2 3
+<nowiki>#</nowiki>_fleet: 1 2 3
 
 0 0 0 #_add_to_survey_CV
 
@@ -6144,21 +6144,21 @@ etc.
 
 1 1 1 #_mult_by_size-at-age_N
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 4 #_maxlambdaphase
 
 1 #_sd_offset
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 3 # number of changes to make to default Lambdas (default value is 1.0)
 
-<pre>#</pre> Like_comp codes: 1=surv; 2=disc; 3=mnwt; 4=length; 5=age; 6=SizeFreq; 7=sizeage; 8=catch;
+<nowiki>#</nowiki> Like_comp codes: 1=surv; 2=disc; 3=mnwt; 4=length; 5=age; 6=SizeFreq; 7=sizeage; 8=catch;
 
-<pre>#</pre> 9=init_equ_catch; 10=recrdev; 11=parm_prior; 12=parm_dev; 13=CrashPen; 14=Morphcomp; 15=Tag-comp; 16=Tag-negbin
+<nowiki>#</nowiki> 9=init_equ_catch; 10=recrdev; 11=parm_prior; 12=parm_dev; 13=CrashPen; 14=Morphcomp; 15=Tag-comp; 16=Tag-negbin
 
-<pre>#</pre>like_comp fleet/survey phase value sizefreq_method
+<nowiki>#</nowiki>like_comp fleet/survey phase value sizefreq_method
 
 1 2 2 1 1
 
@@ -6166,43 +6166,43 @@ etc.
 
 4 2 3 1 1
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre> lambdas (for info only; columns are phases)
+<nowiki>#</nowiki> lambdas (for info only; columns are phases)
 
-<pre>#</pre> 0 0 0 0 #_CPUE/survey:_1
+<nowiki>#</nowiki> 0 0 0 0 #_CPUE/survey:_1
 
-<pre>#</pre> 1 1 1 1 #_CPUE/survey:_2
+<nowiki>#</nowiki> 1 1 1 1 #_CPUE/survey:_2
 
-<pre>#</pre> 1 1 1 1 #_CPUE/survey:_3
+<nowiki>#</nowiki> 1 1 1 1 #_CPUE/survey:_3
 
-<pre>#</pre> 1 1 1 1 #_lencomp:_1
+<nowiki>#</nowiki> 1 1 1 1 #_lencomp:_1
 
-<pre>#</pre> 1 1 1 1 #_lencomp:_2
+<nowiki>#</nowiki> 1 1 1 1 #_lencomp:_2
 
-<pre>#</pre> 0 0 0 0 #_lencomp:_3
+<nowiki>#</nowiki> 0 0 0 0 #_lencomp:_3
 
-<pre>#</pre> 1 1 1 1 #_agecomp:_1
+<nowiki>#</nowiki> 1 1 1 1 #_agecomp:_1
 
-<pre>#</pre> 1 1 1 1 #_agecomp:_2
+<nowiki>#</nowiki> 1 1 1 1 #_agecomp:_2
 
-<pre>#</pre> 0 0 0 0 #_agecomp:_3
+<nowiki>#</nowiki> 0 0 0 0 #_agecomp:_3
 
-<pre>#</pre> 1 1 1 1 #_size-age:_1
+<nowiki>#</nowiki> 1 1 1 1 #_size-age:_1
 
-<pre>#</pre> 1 1 1 1 #_size-age:_2
+<nowiki>#</nowiki> 1 1 1 1 #_size-age:_2
 
-<pre>#</pre> 0 0 0 0 #_size-age:_3
+<nowiki>#</nowiki> 0 0 0 0 #_size-age:_3
 
-<pre>#</pre> 1 1 1 1 #_init_equ_catch
+<nowiki>#</nowiki> 1 1 1 1 #_init_equ_catch
 
-<pre>#</pre> 1 1 1 1 #_recruitments
+<nowiki>#</nowiki> 1 1 1 1 #_recruitments
 
-<pre>#</pre> 1 1 1 1 #_parameter-priors
+<nowiki>#</nowiki> 1 1 1 1 #_parameter-priors
 
-<pre>#</pre> 1 1 1 1 #_parameter-dev-vectors
+<nowiki>#</nowiki> 1 1 1 1 #_parameter-dev-vectors
 
-<pre>#</pre> 1 1 1 1 #_crashPenLambda
+<nowiki>#</nowiki> 1 1 1 1 #_crashPenLambda
 
 1 # (0/1) read specs for more stddev reporting
 
@@ -6218,9 +6218,9 @@ etc.
 
 == <span id="_Toc329693535" class="anchor"><span id="_Toc334088548" class="anchor"></span></span>17.6 DATA FILE ==
 
-<pre>#</pre>V3.23b
+<nowiki>#</nowiki>V3.23b
 
-<pre>#</pre>C data file for simple example
+<nowiki>#</nowiki>C data file for simple example
 
 1971 #_styr
 
@@ -6256,7 +6256,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 31 #_N_lines_of_catch_to_read
 
-<pre>#</pre>_catch_biomass(mtons):_columns_are_fisheries,year,season
+<nowiki>#</nowiki>_catch_biomass(mtons):_columns_are_fisheries,year,season
 
 0 1971 1
 
@@ -6320,17 +6320,17 @@ FISHERY1%SURVEY1%SURVEY2
 
 3000 2001 1
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 21 #_N_cpue_and_surveyabundance_observations
 
-<pre>#</pre>_Units: 0=numbers; 1=biomass; 2=F
+<nowiki>#</nowiki>_Units: 0=numbers; 1=biomass; 2=F
 
-<pre>#</pre>_Errtype: -1=normal; 0=lognormal; &gt;0=T
+<nowiki>#</nowiki>_Errtype: -1=normal; 0=lognormal; &gt;0=T
 
-<pre>#</pre>_Fleet Units Errtype
+<nowiki>#</nowiki>_Fleet Units Errtype
 
 1 1 0 # FISHERY1
 
@@ -6338,7 +6338,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 3 0 0 # SURVEY2
 
-<pre>#</pre>_year seas index obs err
+<nowiki>#</nowiki>_year seas index obs err
 
 1977 1 2 339689 0.3 # SURVEY1
 
@@ -6382,27 +6382,27 @@ FISHERY1%SURVEY1%SURVEY2
 
 2001 1 3 1.69379 0.7 # SURVEY2
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 #_N_fleets_with_discard
 
-<pre>#</pre>_discard_units (1=same_as_catchunits(bio/num); 2=fraction; 3=numbers)
+<nowiki>#</nowiki>_discard_units (1=same_as_catchunits(bio/num); 2=fraction; 3=numbers)
 
-<pre>#</pre>_discard_errtype: &gt;0 for DF of T-dist(read CV below); 0 for normal with CV; -1 for normal with se; -2 for lognormal
+<nowiki>#</nowiki>_discard_errtype: &gt;0 for DF of T-dist(read CV below); 0 for normal with CV; -1 for normal with se; -2 for lognormal
 
-<pre>#</pre>Fleet Disc_units err_type
+<nowiki>#</nowiki>Fleet Disc_units err_type
 
 0 #N discard obs
 
-<pre>#</pre>_year seas index obs err
+<nowiki>#</nowiki>_year seas index obs err
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 #_N_meanbodywt_obs
 
 30 #_DF_for_meanbodywt_T-distribution_like
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 2 # length bin method: 1=use databins; 2=generate from binwidth,min,max below; 3=read vector
 
@@ -6412,7 +6412,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 94 # maximum size in the population (lower edge of last bin)
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 #_comp_tail_compression
 
@@ -6426,7 +6426,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 40 #_N_Length_obs
 
-<pre>#</pre>Yr Seas Flt/Svy Gender Part Nsamp datavector(female-male)
+<nowiki>#</nowiki>Yr Seas Flt/Svy Gender Part Nsamp datavector(female-male)
 
 1971 1 1 3 0 125 0 0 0 0 0 0 0 0 0 4 1 1 2 4 1 5 6 2 3 11 8 4 5 0 0 0 0 0 0 0 0 0 0 1 0 1 3 0 3 4 2 4 5 9 17 8 3 8 0 0
 
@@ -6508,7 +6508,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 2001 1 2 3 0 125 0 0 0 0 0 2 3 5 7 5 9 2 9 5 4 4 1 1 2 2 8 0 0 0 0 0 0 0 0 2 1 4 6 5 6 4 3 4 4 5 1 3 2 1 3 2 0 0 0 0
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 17 #_N_age_bins
 
@@ -6530,7 +6530,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 1 #_combine males into females at or below this bin number
 
-<pre>#</pre>Yr Seas Flt/Svy Gender Part Ageerr Lbin_lo Lbin_hi Nsamp datavector(female-male)
+<nowiki>#</nowiki>Yr Seas Flt/Svy Gender Part Ageerr Lbin_lo Lbin_hi Nsamp datavector(female-male)
 
 1971 1 1 3 0 2 1 -1 75 0 0 0 0 3 1 1 4 2 1 0 1 2 2 13 2 3 0 0 4 2 1 1 2 1 2 2 1 2 1 2 6 5 8
 
@@ -6612,13 +6612,13 @@ FISHERY1%SURVEY1%SURVEY2
 
 2001 1 2 3 0 2 1 -1 75 4 0 4 11 5 3 4 2 2 0 0 0 0 0 2 0 0 0 2 4 7 11 5 2 0 2 2 2 0 0 0 1 0 0
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 4 #_N_MeanSize-at-Age_obs
 
-<pre>#</pre>Yr Seas Flt/Svy Gender Part Ageerr Ignore datavector(female-male)
+<nowiki>#</nowiki>Yr Seas Flt/Svy Gender Part Ageerr Ignore datavector(female-male)
 
-<pre>#</pre> samplesize(female-male)
+<nowiki>#</nowiki> samplesize(female-male)
 
 1971 1 1 3 0 1 2 29.8931 40.6872 44.7411 50.027 52.5794 56.1489 57.1033 61.1728 61.7417 63.368 64.4088 65.6889 67.616 68.5972 69.9177 71.0443 72.3609 32.8188 39.5964 43.988 50.1693 53.1729 54.9822 55.3463 60.3509 60.7439 62.3432 64.3224 65.1032 64.1965 66.7452 67.5154 70.8749 71.2768 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
 
@@ -6628,7 +6628,7 @@ FISHERY1%SURVEY1%SURVEY2
 
 1995 1 2 3 0 1 2 34.6022 38.3176 42.9052 48.2752 50.6189 53.476 56.7806 59.4127 60.5964 60.5537 65.3608 64.7263 67.4315 67.1405 68.9908 71.9886 74.1594 35.169 40.2404 43.8878 47.3519 49.9906 52.2207 54.9035 58.6058 60.0957 62.4046 62.2298 62.1437 66.2116 65.7657 69.9544 70.6518 71.4371 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20 20
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 #_N_environ_variables
 
@@ -6636,19 +6636,19 @@ FISHERY1%SURVEY1%SURVEY2
 
 0 # N sizefreq methods to read
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 # no tag data
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 0 # no morphcomp data
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 999
 
-<pre>#</pre>
+<nowiki>#</nowiki>
 
 = References =
 
