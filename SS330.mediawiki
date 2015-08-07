@@ -2241,32 +2241,27 @@ These 7 parameters are only included in the control file if one of the ageing er
 Until a more complete description and examples are developed, here’s the code for creation of the vectors of mean age’ and stddev of age’:
 
  <nowiki>
- for (a=1; a&lt;=nages;a++)
+ for (a=1; a<=nages;a++)
  {
-   if(r_ages(a)&lt;age_err_parm(1)) // no ageing bias
+   if(r_ages(a)<age_err_parm(1)) // no ageing bias
    {
      age_err(Use_AgeKeyZero,1,a)=r_ages(a)+0.5;
      age_err(Use_AgeKeyZero,2,a)=r_ages(a)/age_err_parm(1)*
-     age_err_parm(4)+1.0e-5;
+                                 age_err_parm(4)+1.0e-5;
    }
    else
    {
      temp=0.0;
-
      if(r_ages(a)&gt;age_err_parm(1))
        temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(4)));
-
      age_err(Use_AgeKeyZero,1,a)=(r_ages(a)+0.5)+
                                  (age_err_parm(2)+temp*(age_err_parm(3)-age_err_parm(2)));
-
      temp=0.0;
-
      if(r_ages(a)&gt;age_err_parm(1))
        temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(7)));
-
      age_err(Use_AgeKeyZero,2,a)=age_err_parm(5)+temp*(age_err_parm(6)-age_err_parm(5));
-     }
    }
+ }
  </nowiki>
 
 The 7 parameters are:
@@ -3096,9 +3091,9 @@ Pattern 14 (age) Revise Age-selectivity pattern #14 to allow selectivity-at-age 
  case 14: // separate parm for each age
  {
    temp=9.-max(sp(1,nages+1)); //forces at least one age to have selex weight equal to 9
-   for (a=0;a&lt;=nages;a++)
+   for (a=0;a<=nages;a++)
    {
-     if(sp(a+1)&gt;-999)
+     if(sp(a+1)>-999)
      {sel_a(y,f,1,a) = 1./(1.+mfexp(-(sp(a+1)+temp)));}
      else
      {sel_a(y,f,1,a) = sel_a(y,f,1,a-1);}
@@ -4816,17 +4811,11 @@ Create a PROFILEVALUES.SS file
 
  <nowiki>
  2 # number of parameters using profile feature
-
  0.16 # value for first selected parameter when runnumber equals 1
-
  0.35 # value for second selected parameter when runnumber equals 1
-
  0.16 # value for first selected parameter when runnumber equals 2
-
  0.40 # value for second selected parameter when runnumber equals 2
-
  0.18 # value for first selected parameter when runnumber equals 3
-
  0.40 # value for second selected parameter when runnumber equals 3
  </nowiki>
 
@@ -4943,14 +4932,14 @@ When SS switches to MCMC or MCEVAL mode, it sets all the bias adjustment factors
 A collection of functions developed as a package, r4ss, for the statistical software R has been created to explore SS model output. The functions include tools for summarizing and plotting results, manipulating files, visualizing model parameterizations, and various other tasks. Currently, information on the code can be found at code.goole.com/p/r4ss which facilities exploration of the functions, code, information on any major changes, and allows for submission of questions or issues. Specific information on the R package, r4ss, can be found on the CRAN website (cran.r-project.org/web/packages/r4ss/index.html). The software package is under constant development to maintain compatibility with new versions of SS and to improve functionality. The code in package form can be installed within R using the commands:
 
  <nowiki>
-     &gt; install.packages(“r4ss”)
-     &gt; library(r4ss)
+     > install.packages(“r4ss”)
+     > library(r4ss)
  </nowiki>
 
 After the package has been install updates can be obtained by:
 
  <nowiki>
-     &gt; update_r4ss_files()
+     > update_r4ss_files()
  </nowiki>
 
 Two of the most commonly useful functions for model diagnostics are SS_output and SS_plots. After running a model using SS the report can be read into R by the SS_output function which stores quantities in a list with named objects. The SS_plots function creates a series of plots that are useful to visual the model fit to the data and the estimated and fixed parameters.
@@ -5246,15 +5235,15 @@ Figure A.2. Timeseries of log recruitment deviations for darkblotched rockfish w
 # '''Initial equilibrium''' – the level of recruitment is typically maintained at the ''R''<sub>0</sub> level even though the initial equilibrium catch will reduce the spawning biomass below the virgin level. If steepness is moderately low or the initial F is high, then the lack of response in recruitment level may appear paradoxical. The logic is that building in the spawner-recruitment response to initial F would significantly complicate the calculations and would imply that the initial equilibrium catch level had been going on for multiple generations. If the lack of response is considered to be problematic in a particular application, then start the model at an earlier year and with a lower initial equilibrium catch so that the dynamics of the spawner-recruitment response get captured in the early period, rather than getting lost in the initial equilibrium.
 # '''Early data-poor period''' – This is the early part of the time series where the only data typically are landed catch. There are no data to inform the model about the specific year-to-year fluctuations in recruitment, although the ending years of this period will begin to be influenced by the data. The “early time period” is not a formal concept. It is up to the user to decide whether to start estimating recruitment deviations beginning with the first year of the model, or to delay such estimation until the data become more informative. Modeling recruitment deviations in this period may lead to a more realistic portrayal of the uncertainty in depletion, but can also lead to spurious patterns in estimated recruitments that may be driven by the fit to index data or other sources that wouldn’t be expected to have accurate information on recruitment.
 
-:'''Option A''': do not estimate recruitment deviations during this early period. During years prior to the first year of recruitment deviations, the model will set the recruitment equal to the level of the spawner-recruitment curve. Thus, it is a mean-based level of recruitment. Because these annual parameters are fixed to the level of the spawner-recruitment curve, they have no additional uncertainty and make no contribution to the variance of the model.
+::'''Option A''': do not estimate recruitment deviations during this early period. During years prior to the first year of recruitment deviations, the model will set the recruitment equal to the level of the spawner-recruitment curve. Thus, it is a mean-based level of recruitment. Because these annual parameters are fixed to the level of the spawner-recruitment curve, they have no additional uncertainty and make no contribution to the variance of the model.
 
-:This approach may produce relatively large, or small, magnitude deviations at the very beginning of the subsequent period, as the model “catches up” to any slight signal that could not be captured through estimated deviations in the early data-poor period. There may be some effect on the estimate of R<sub>0</sub> as a result of lack of model flexibility in balancing early period removals with signal in the early portion of the data-rich period.
+::This approach may produce relatively large, or small, magnitude deviations at the very beginning of the subsequent period, as the model “catches up” to any slight signal that could not be captured through estimated deviations in the early data-poor period. There may be some effect on the estimate of R<sub>0</sub> as a result of lack of model flexibility in balancing early period removals with signal in the early portion of the data-rich period.
 
-:'''Option B''': estimate recruitment deviations for all the early years. Each of these recruitment deviations is now a dev parameter so will have a variance that contributes to the total model variance. The estimated standard deviation of each of these dev parameters should be similar to ''<sub>R</sub>'' because ''<sub>R</sub>'' is the only constraint on these parameters (however, the last few in the sequence will begin to feel the effect of the data so may have lower standard deviations).
+::'''Option B''': estimate recruitment deviations for all the early years. Each of these recruitment deviations is now a dev parameter so will have a variance that contributes to the total model variance. The estimated standard deviation of each of these dev parameters should be similar to ''<sub>R</sub>'' because ''<sub>R</sub>'' is the only constraint on these parameters (however, the last few in the sequence will begin to feel the effect of the data so may have lower standard deviations).
 
 # '''Data-rich period''': Here the data inform the model on the year-to-year level of recruitment. These fluctuations in recruitment are assumed to have a lognormal distribution around the log-bias adjusted spawner-recruitment curve. The level of ''<sub>R</sub>'' input to the model should match this level of fluctuation to a reasonable degree. Because the recruitments are lognormal, they produce a mean biomass level that is comparable to the virgin biomass and thus the depletion level can be calculated without bias. However, if the early period has recruitment deviations estimated by MPD, then the depletion levels during the early part of the data-rich period may have some lingering effect of negative bias during the early time period.
 
-The level of <sub>''R''</sub> should be at least as large as the level of variability in these estimated recruitments. If too high a level of <sub>''R''</sub> is used, then a bias can occur in the estimate of spawner-recruitment steepness, which determines the trend in recruitment. This occurs when the early recruitments are taken directly from the spawner-recruitment curve, so are mean unbiased, then the later recruitments are estimated as deviations from the log-bias adjusted curve. If <sub>''R''</sub> is too large, then the bias-adjustment is too large, and the model may compensate by increasing steepness to keep the mean level of recent recruitments at the correct level.
+::The level of <sub>''R''</sub> should be at least as large as the level of variability in these estimated recruitments. If too high a level of <sub>''R''</sub> is used, then a bias can occur in the estimate of spawner-recruitment steepness, which determines the trend in recruitment. This occurs when the early recruitments are taken directly from the spawner-recruitment curve, so are mean unbiased, then the later recruitments are estimated as deviations from the log-bias adjusted curve. If <sub>''R''</sub> is too large, then the bias-adjustment is too large, and the model may compensate by increasing steepness to keep the mean level of recent recruitments at the correct level.
 
 # '''Recent Years/Forecast''': Here the situation is very similar to the early time period in that there are no data to inform the model about the year-to-year pattern in recruitment fluctuations so all devs will be pulled to a zero level in the MPD. The structure of SS creates no sharp dividing line between the estimation period and the forecast period. In many cases one or more recruitments at the end of the time series will lack appreciable signal in the data and should therefore be treated as forecast recruit deviations. To the degree that some variability is observed in these recruitments, partial or full bias correction may be desirable for these devs separate from the purely forecast devs, there is therefore an additional control for the level of bias correction applied to forecast deviations occurring prior to endyear+1.
 
