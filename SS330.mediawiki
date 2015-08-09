@@ -2598,9 +2598,15 @@ In SS2, recruitment log(L) contained a term, + N_forecast_rec_devs*log(sigmaR). 
 
 The recruitment bias adjustment implemented in SS is based upon the work being documented in Methot and Taylor (2011) and following the work of Maunder and Deriso (2003). The concept is based upon the following logic. SigmaR represents the true variability of recruitment in the population. It provides the constraining penalty for the estimates of recruitment deviations and it is not affected by data. Where data that are informative about recruitment deviations are available, the total variability in recruitment, sigmaR, is partitioned into a signal (the variability among the recruitment estimates) and the residual, the variance of each recruitment estimate (see eq. below). Where there are no data, no signal can be estimated and the individual recruitment deviations collapse towards 0.0 and the variance of each recruitment deviation approaches sigmaR. Conversely, where there highly informative data about the recruitment deviations, then the variability among the estimated recruitment deviations will approach sigmaR and the variance of each recruitment deviation will approach zero. Perfect data will estimate the recruitment time series signal perfectly. Of course, we never have perfect data so we should always expect the estimated signal (variability among the recruitment deviations) to be less than the true population recruitment variability.
 
-[[File:media/image16.wmf]][[File:media/image17.wmf]]The correct offset (bias adjustment) to apply to the expected value for recruitment is based on the concept that a time series of estimated recruitments should be mean unbiased, not median unbiased, because the biomass of a stock depends upon the cumulative number of recruits, which is dominated by the large recruitments. The degree of offset depends upon the degree of recruitment signal that can be estimated. Where no recruitment signal can be estimated, the median recruitment is the same as the mean recruitment, so no offset is applied. Where lognormal recruitment signal can be estimated, the mean recruitment will be greater than the median recruitment. The value of the offset then depends upon the partitioning of sigmaR into between and within recruitment variability. The most appropriate degree of bias adjustment can be approximated from the relationship among sigmaR, recruitment variability (the signal), and recruitment residual error.
+[[File:media/image16.wmf]]
 
-[[File:media/image18.emf]]Because the quantity and quality of data varies during a time series, SS allows the user to control the rate at which the offset is ramped in during the early, data-poor years, and then ramped back to zero for the forecast years.
+[[File:media/image17.wmf]]
+
+The correct offset (bias adjustment) to apply to the expected value for recruitment is based on the concept that a time series of estimated recruitments should be mean unbiased, not median unbiased, because the biomass of a stock depends upon the cumulative number of recruits, which is dominated by the large recruitments. The degree of offset depends upon the degree of recruitment signal that can be estimated. Where no recruitment signal can be estimated, the median recruitment is the same as the mean recruitment, so no offset is applied. Where lognormal recruitment signal can be estimated, the mean recruitment will be greater than the median recruitment. The value of the offset then depends upon the partitioning of sigmaR into between and within recruitment variability. The most appropriate degree of bias adjustment can be approximated from the relationship among sigmaR, recruitment variability (the signal), and recruitment residual error.
+
+[[File:media/image18.emf]]
+
+Because the quantity and quality of data varies during a time series, SS allows the user to control the rate at which the offset is ramped in during the early, data-poor years, and then ramped back to zero for the forecast years.
 
 On output to report.sso, SS calculates the mean bias adjustment during the early and main eras and compares it to the rmse of estimated recruitment devs. A warning is generated if the rmse is small and the bias adjustment is larger than 2.0 times the ratio of rmse<sup>2</sup> to sigmaR<sup>2</sup>.
 
@@ -3215,7 +3221,9 @@ Pattern 25 (size) and 26 (age): Exponential-logistic
 
 :p3 – descending rate, min: 0.001, max: 0.5, reasonable start value: 0.01. A value of 0.001 provides a nearly asymptotic curve. Values above 0.2 provide strongly dome-shaped function in which the p3 and p1 parameters interact strongly.
 
-[[File:media/image29.emf]]Figure . Exponential-logistic selectivity with p1=0.3, p2=0.5, p3=0. 02.
+[[File:media/image29.emf]]
+
+Figure . Exponential-logistic selectivity with p1=0.3, p2=0.5, p3=0. 02.
 
 Pattern #27 Cubic Spline (age and size) -
 
@@ -4583,145 +4591,145 @@ Then the time series of output, with standard deviation of estimates, are produc
 
 ADMB NOTE: while vectors of null length are very useful for controlling optional model inputs, they cannot be used with current version of ADMB for sdreport quantities.
 
-''MGparm_By_Year_after_adjustments''
+<u>MGparm_By_Year_after_adjustments</u>
 
 This block shows the time series of Mgparms by year after adjustment by environmental links, blocks and deviations.
 
-''SELparm(Size)_By_Year_after_adjustments''
+<u>SELparm(Size)_By_Year_after_adjustments</u>
 
 This block shows the size selectivity parameters, after adjustment, for each year in which a change occurs.
 
-''SELparm(Age)_By_Year_after_adjustments''
+<u>SELparm(Age)_By_Year_after_adjustments</u>
 
 This block shows the age selectivity parameters, after adjustment, for each year in which a change occurs.
 
-''RECRUITMENT_DIST''
+<u>RECRUITMENT_DIST</u>
 
 This block shows the distribution of recruitment across growth patterns, genders, birthseasons, and areas in the endyr of the model.
 
-''MORPH_INDEXING''
+<u>MORPH_INDEXING</u>
 
 This block shows the internal index values for various quantities. It can be a useful reference for complex model setups. The vocabulary is: Bio_Pattern refers to a collection of cohorts with the same defined growth and natural mortality parameters; Gender is the next main index. If recruitment occurs in multiple seasons, then Birthseas is the index for that factor. The index labeled “Morph” is used as a continuous index across all the other factor-specific indices. If sub-morphs are used, they are nested within the Bio_Pattern x Gender x Birthseas morphs. However, some of the output tables use the column label “morph” as a continuous index across morphs and sub-morphs. Note that there is no index here for area. Each of the cohorts is distributed across areas and they retain their biological characteristics as they move among areas.
 
-''SIZEFREQ_TRANSLATION''
+<u>SIZEFREQ_TRANSLATION</u>
 
 If the generalize size frequency approach is used, this block shows the translation probabilities between population length bins and the units of the defined size frequency method. If the method uses body weight as the accumulator, then output is in corresponding units.
 
-''MOVEMENT''
+<u>MOVEMENT</u>
 
 This block shows movement rate between areas in a multi-area model.
 
-''EXPLOITATION''
+<u>EXPLOITATION</u>
 
 This block shows the time series of the selected F_std unit and the F multiplier for each fleet in terms of harvest rate (if Pope’s approximation is used) or fully selected F.
 
-''TIME_SERIES''
+<u>TIME_SERIES</u>
 
 This section reports the time series of abundance, recruitment and catch for each of the areas (populations). It extends into the forecast period. Output quantities include summary biomass and summary numbers for each gender and G_pattern. For each fishing fleet, the output includes: encountered (e.g. selected) catch biomass, dead catch biomass (which takes into account discard and discard mortality), retained catch biomass, same 3 quantities in terms of numbers, the observed catch (input catch value which should be closely matched by the retained catch) and the fully selected F multiplier. So even though input catch is either in terms of biomass or numbers, the output catch is shown in both.
 
 The final column shows the spawning biomass as calculated with the start year’s fecundity-at-age. If there are time-varying life history parameters, this column will show the impact of these changes on the calculation of spawning biomass in comparison to the spawning biomass calculated with the current year’s life history.
 
-''SPR_series''
+<u>SPR_series</u>
 
 This section reports on the yield per recruit and biomass per recruit calculations according to the current year’s life history, fishery selectivity and fishing intensity. It is annual, so accumulates the effects across seasons and areas (if any are defined). The level of recruitment used for the calculations is R0, the virgin recruitment level. The report contains: Bio_all (fished total biomass at R0); Bio_Smry(fished summary biomass at R0); SPBzero (unfished spawning biomass at R0 and current year’s life history); SPBfished (fished spawning biomass at R0 and current year’s life history); SPBfished/R (fished spawning biomass per recruit); SPR (spawning potential ratio equal to SPBfished/SPBzero); Y/R (yield per recruit); GenTime (unfished generation time equal to mean age weighted by fecundity at age). Additional exploitation statistics are the AveF (average F across ages beginning at the summary age) for each gender, and the maxF among ages for each gender. Note that these two F quantities do not distinguish among areas in a multi-area model. This report section extends into the forecast period.
 
-''SPAWN_RECRUIT''
+<u>SPAWN_RECRUIT</u>
 
 This section shows the spawner output and recruitment. The column “exp-recr” shows the level estimated by the spawner-recruitment curve. The column “with-env” adjusts this value according to the inputted environmental conditions for that year. The column “bias-adj” shows the downward adjustment of the central tendency for the log-scale deviations so that the expected value for the mean recruitment will be unbiased. Finally, the column “pred-recr” shows the value used in the model after adjusting for the year specific recruitment deviation. Early years (prior to start of the recruitment deviations), including the virgin recruitment level, use the “exp-recr” level of recruitment. If the recruitment deviations stop before the ending year, then recruitment deviations for those years can be estimated as forecast recruitment deviations and will be labeled with “forecast” in this output. The root mean squared error among the recruitment deviations within the early and main eras is shown and compared to sigmaR and to the mean bias adjustment in order to guide the fine-tuning of the max_biasadjustment, the ramp in bias_adjustment, and the value of sigmaR.
 
-''INDEX_1''
+<u>INDEX_1</u>
 
 This section lists the options used for processing the abundance index data.
 
-''INDEX_2''
+<u>INDEX_2</u>
 
 This section reports the observed and expected values for each index. All are reported in one list with index number included as a selection field. At the bottom of this section, the root mean squared error of the fit to each index is compared to the mean input error level to assist the user in gauging the goodness-of-fit and potentially adjusting the input level of imprecision.
 
-''INDEX_3''
+<u>INDEX_3</u>
 
 This section shows the parameter number assigned to each parameter used in this section.
 
-''DISCARD''
+<u>DISCARD</u>
 
 This is the list of observed and expected values for the amount (or fraction) discard.
 
-''MEAN_BODY_WT''
+<u>MEAN_BODY_WT</u>
 
 This is the list of observed and expected values for the mean body weight.
 
-''FIT_LEN_COMPS''
+<u>FIT_LEN_COMPS</u>
 
 This is the list of the goodness of fit to the length compositions. The input and output levels of effective sample size are shown as a guide to adjusting the input levels to better match the model’s ability to replicate these observations.
 
-''FIT_AGE_COMPS''
+<u>FIT_AGE_COMPS</u>
 
 This has the same format as the length composition section.
 
-''FIT_SIZE_COMPS''
+<u>FIT_SIZE_COMPS</u>
 
 This has the same format as the length composition section and is used for the generalized size composition summary.
 
-''LEN_SELEX''
+<u>LEN_SELEX</u>
 
 Here is the length selectivity and other length specific quantities for each fishery and survey.
 
-''AGE_SELEX''
+<u>AGE_SELEX</u>
 
 Here is reported the time series of age selectivity and other age-related quantities for each fishery and survey. Some are directly computed in terms of age, and others are derived from the combination of a length-based factor and the distribution of size-at-age.
 
-''ENVIRONMENTAL_DATA''
+<u>ENVIRONMENTAL_DATA</u>
 
 The input values of environmental data are echoed here. In the future, the summary biomass in the previous year will be mirrored into environmental column –2 and that the age zero recruitment deviation into environmental column –1. Once so mirrored, they may enable density-dependent effects on model parameters.
 
-''NUMBERS_AT_AGE''
+<u>NUMBERS_AT_AGE</u>
 
 The output (in thousands of fish) is shown for each cohort tracked in the model.
 
-''NUMBERS_AT_LENGTH''
+<u>NUMBERS_AT_LENGTH</u>
 
 The output is shown for each cohort tracked in the model.
 
-''CATCH_AT_AGE''
+<u>CATCH_AT_AGE</u>
 
 The output is shown for each fleet. It is not necessary to show by area because each fleet operates in only one area.
 
-''BIOLOGY''
+<u>BIOLOGY</u>
 
 The first biology section shows the length-specific quantities in the ending year of the time series only. The derived quantity spawn is the product of female body weight, maturity and fecundity per weight. The second section shows natural mortality.
 
-''Growth_Parameters''
+<u>Growth_Parameters</u>
 
 This section shows the growth parameters, and associated derived quantities, for each year in which a change is estimated.
 
-''Biology_at_Age''
+<u>Biology_at_Age</u>
 
 This section shows derived size-at-age and other quantities. It is the basis for the Bio report page of the Excel output processor.
 
-''MEAN_BODY_WT(begin)''
+<u>MEAN_BODY_WT(begin)</u>
 
 This section reports the time series of mean body weight for each morph. Values shown are for the beginning of each season of each year.
 
-''MEAN_SIZE_TIMESERIES''
+<u>MEAN_SIZE_TIMESERIES</u>
 
 This section shows the time series of mean length-at-age for each morph. At the bottom is the average mean size as the weighted average across all morphs for each gender.
 
-''AGE_LENGTH_KEY''
+<u>AGE_LENGTH_KEY</u>
 
 This is reported for the midpoint of each season in the ending year.
 
-''AGE_AGE_KEY''
+<u>AGE_AGE_KEY</u>
 
 This is the calculated distribution of observed ages for each true age for each of the defined ageing keys.
 
-''Selectivity_Database''
+<u>Selectivity_Database</u>
 
 This section contains the selectivities organized as a database, rather than as a set of vectors.
 
-''Spawning_Biomass_Report_2, etc.''
+<u>Spawning_Biomass_Report_2, etc.</u>
 
 The section shows annual total spawning biomass, then numbers-at-age at the beginning of each year for each Bio_Pattern and Gender as summed over sub-morphs and areas. Then Z-at-age is reported simply as ln(Nt+1,a+1 / Nt,a). Then the Report_1 section loops back through the time series with all F values set to zero so that a dynamic Bzero, N-at-age, and M-at-age can be reported. The difference between Report_1 and Report_2 can be used to create an aggregate F-at-age.
 
-''Composition_Database''
+<u>Composition_Database</u>
 
 This section is reported to a separate file, compreport.sso, and contains the length composition, age composition, and mean size-at-age observed and expected values. It is arranged in a database format, rather than an array of vectors. Software to filter the output allows display of subsets of the database.
 
@@ -5431,67 +5439,67 @@ All of the files below are ''*.ss_new'' files as output by SS.
 
  <nowiki>
 
-<nowiki>#</nowiki>V3.23b
+ #V3.23b
 
-<nowiki>#</nowiki>C starter comment here
+ #C starter comment here
 
-simple.dat
+ simple.dat
 
-simple.ctl
+ simple.ctl
 
-0 # 0=use init values in control file; 1=use ss3.par
+ 0 # 0=use init values in control file; 1=use ss3.par
 
-1 # run display detail (0,1,2)
+ 1 # run display detail (0,1,2)
 
-1 # detailed age-structured reports in REPORT.SSO (0,1)
+ 1 # detailed age-structured reports in REPORT.SSO (0,1)
 
-0 # write detailed checkup.sso file (0,1)
+ 0 # write detailed checkup.sso file (0,1)
 
-0 # write parm values to ParmTrace.sso (0=no,1=good,active; 2=good,all; 3=every_iter,all_parms; 4=every,active)
+ 0 # write parm values to ParmTrace.sso (0=no,1=good,active; 2=good,all; 3=every_iter,all_parms; 4=every,active)
 
-1 # write to cumreport.sso (0=no,1=like&amp;timeseries; 2=add survey fits)
+ 1 # write to cumreport.sso (0=no,1=like&amp;timeseries; 2=add survey fits)
 
-1 # Include prior_like for non-estimated parameters (0,1)
+ 1 # Include prior_like for non-estimated parameters (0,1)
 
-1 # Use Soft Boundaries to aid convergence (0,1) (recommended)
+ 1 # Use Soft Boundaries to aid convergence (0,1) (recommended)
 
-3 # Number of datafiles to produce: 1st is input, 2nd is estimates, 3rd and higher are bootstrap
+ 3 # Number of datafiles to produce: 1st is input, 2nd is estimates, 3rd and higher are bootstrap
 
-10 # Turn off estimation for parameters entering after this phase
+ 10 # Turn off estimation for parameters entering after this phase
 
-10 # MCeval burn interval
+ 10 # MCeval burn interval
 
-2 # MCeval thin interval
+ 2 # MCeval thin interval
 
-0 # jitter initial parm value by this fraction
+ 0 # jitter initial parm value by this fraction
 
-1969 # min yr for sdreport outputs (-1 for styr)
+ 1969 # min yr for sdreport outputs (-1 for styr)
 
-2011 # max yr for sdreport outputs (-1 for endyr; -2 for endyr+Nforecastyrs
+ 2011 # max yr for sdreport outputs (-1 for endyr; -2 for endyr+Nforecastyrs
 
-0 # N individual STD years
+ 0 # N individual STD years
 
-<nowiki>#</nowiki>vector of year values
+ #vector of year values
 
-0.0001 # final convergence criteria (e.g. 1.0e-04)
+ 0.0001 # final convergence criteria (e.g. 1.0e-04)
 
-0 # retrospective year relative to end year (e.g. -4)
+ 0 # retrospective year relative to end year (e.g. -4)
 
-1 # min age for calc of summary biomass
+ 1 # min age for calc of summary biomass
 
-1 # Depletion basis: denom is: 0=skip; 1=rel X*B0; 2=rel X*Bmsy; 3=rel X*B_styr
+ 1 # Depletion basis: denom is: 0=skip; 1=rel X*B0; 2=rel X*Bmsy; 3=rel X*B_styr
 
-0.4 # Fraction (X) for Depletion denominator (e.g. 0.4)
+ 0.4 # Fraction (X) for Depletion denominator (e.g. 0.4)
 
-1 # SPR_report_basis: 0=skip; 1=(1-SPR)/(1-SPR_tgt); 2=(1-SPR)/(1-SPR_MSY); 3=(1-SPR)/(1-SPR_Btarget); 4=rawSPR
+ 1 # SPR_report_basis: 0=skip; 1=(1-SPR)/(1-SPR_tgt); 2=(1-SPR)/(1-SPR_MSY); 3=(1-SPR)/(1-SPR_Btarget); 4=rawSPR
 
-4 # F_report_units: 0=skip; 1=exploitation(Bio); 2=exploitation(Num); 3=sum(Frates); 4=true F for range of ages
+ 4 # F_report_units: 0=skip; 1=exploitation(Bio); 2=exploitation(Num); 3=sum(Frates); 4=true F for range of ages
 
-20 23 #_min and max age over which average F will be calculated
+ 20 23 #_min and max age over which average F will be calculated
 
-1 # F_report_basis: 0=raw; 1=F/Fspr; 2=F/Fmsy ; 3=F/Fbtgt
+ 1 # F_report_basis: 0=raw; 1=F/Fspr; 2=F/Fmsy ; 3=F/Fbtgt
 
-999 # check value for end of file
+ 999 # check value for end of file
 
  </nowiki>
 
