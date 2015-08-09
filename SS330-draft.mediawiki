@@ -2582,7 +2582,7 @@ Some example plots for various levels of S_frac and beta are shown below.
 
 The Shepherd stock recuit curve is calculated as:
 
-[[File:media/image14.wmf]]
+[[File:image14.png]]
 
 where ''h<sub>adj</sub>'' is the transformed steepness parameter and ''c'' is the shape parameter for the stock recruitment curve.
 
@@ -2598,9 +2598,9 @@ In SS2, recruitment log(L) contained a term, + N_forecast_rec_devs*log(sigmaR). 
 
 The recruitment bias adjustment implemented in SS is based upon the work being documented in Methot and Taylor (2011) and following the work of Maunder and Deriso (2003). The concept is based upon the following logic. SigmaR represents the true variability of recruitment in the population. It provides the constraining penalty for the estimates of recruitment deviations and it is not affected by data. Where data that are informative about recruitment deviations are available, the total variability in recruitment, sigmaR, is partitioned into a signal (the variability among the recruitment estimates) and the residual, the variance of each recruitment estimate (see eq. below). Where there are no data, no signal can be estimated and the individual recruitment deviations collapse towards 0.0 and the variance of each recruitment deviation approaches sigmaR. Conversely, where there highly informative data about the recruitment deviations, then the variability among the estimated recruitment deviations will approach sigmaR and the variance of each recruitment deviation will approach zero. Perfect data will estimate the recruitment time series signal perfectly. Of course, we never have perfect data so we should always expect the estimated signal (variability among the recruitment deviations) to be less than the true population recruitment variability.
 
-[[File:media/image16.wmf]]
+[[File:image16.png]]
 
-[[File:media/image17.wmf]]
+[[File:image17.png]]
 
 The correct offset (bias adjustment) to apply to the expected value for recruitment is based on the concept that a time series of estimated recruitments should be mean unbiased, not median unbiased, because the biomass of a stock depends upon the cumulative number of recruits, which is dominated by the large recruitments. The degree of offset depends upon the degree of recruitment signal that can be estimated. Where no recruitment signal can be estimated, the median recruitment is the same as the mean recruitment, so no offset is applied. Where lognormal recruitment signal can be estimated, the mean recruitment will be greater than the median recruitment. The value of the offset then depends upon the partitioning of sigmaR into between and within recruitment variability. The most appropriate degree of bias adjustment can be approximated from the relationship among sigmaR, recruitment variability (the signal), and recruitment residual error.
 
@@ -3181,7 +3181,7 @@ For the final selectivity parameter (#6),
 
 &lt;-1000: set selectivity constant for bins greater than bin number = -1000 – value.
 
-[[File:media-image26.wmf]]
+[[File:image26.png]]
 
 
 Figure Selectivity pattern 24, double normal, showing sub-functions and steep logistic joiners
@@ -3953,7 +3953,7 @@ randwalk
 |
 |}
 
-[[File:media/image33.wmf]]
+[[File:image33.png]]
 
 {|
 |ENV
@@ -4366,11 +4366,11 @@ The F<sub>MSY</sub> can be calculated, or set equal to one of the other F refere
 
 The reference point output is shown in the table below:
 
-[[File:media/image36.wmf]]
+[[File:image36.png]]
 
 The forecast is done once using the Target SPR and once using the adjustments specified in the 40:10 section of forecast.ss input. Each section contains a time series of seasonal biomass and catch, followed by a time series of population numbers-at-age for each morph.
 
-[[File:media/image37.wmf]]
+[[File:image37.png]]
 
 where:
 
@@ -4416,7 +4416,7 @@ The time series output described above is detailed by season, area, morph and fi
 <li><p>Total exploitation rate (total dead catch divided by the summary biomass at the beginning of the year).</p></li></ol>
 </li></ol>
 
-[[File:media/image38.wmf]]
+[[File:image38.png]]
 
 Figure . Two examples of harvest forecast adjustment: one adjusts catch and the other adjusts F.
 
@@ -4737,7 +4737,7 @@ SS model runs can be restarted from a previously estimated set of parameter valu
 
 The SS graphical interface uses the same general approach as other stock assessment models in the NOAA Fisheries Assessment Toolbox. The GUI reads and writes DOS text files that are identical in content to the text files described in this document. When the GUI is started, the user sees the Input Files screen. Click on File-Open Existing SS File, navigate to the folder containing the target files, and open STARTER.SS. The GUI opens all necessary files.
 
-[[File:media-image39.png]]
+[[File:image39.png]]
 
 After reading the files, the user can then select one of the 5 windows for reviewing and editing input information. These windows are:
 
@@ -4753,7 +4753,7 @@ After reading the files, the user can then select one of the 5 windows for revie
 
 Each window contains a multiple document interface with different tabs for different categories of information.
 
-[[File:media-image40.png]]
+[[File:image40.png]]
 
 The GUI contains an internal editing window that allows for editing a cell, or continuously editing within a row or column. Marking a block of cells or clicking on a row or column header calls up a cut – paste option. In addition, blocks of information can be cut from external text editors or spreadsheets and pasted into the GUI cells, but only if the size of the block conforms. Also the user can resize the width of columns to allow viewing the most relevant columns more easily.
 
@@ -4834,11 +4834,11 @@ Two of the most commonly useful functions for model diagnostics are SS_output an
 
 Example of the data displayed used the SS_output function.
 
-[[File:media-image41.png]]
+[[File:image41.png]]
 
 Example of plots created using the SS_plots functions.
 
-[[File:media-image42.png]]
+[[File:image42.png]]
 
 The functions included in r4ss ranging from general use to functions developed for specific model applications:
 
@@ -5111,11 +5111,11 @@ This section has been removed from the user manual. Information on changes to SS
 
 Recruitments in SS are defined as lognormal deviates around a log-bias adjusted spawner-recruitment curve. The magnitude of the log-bias adjustment is calculated from the level of ''<sub>R</sub>'', which is the standard deviation of the recruitment deviations (in log-space). There are 5 segments of the time series in which to consider the effect of the log-bias adjustment: virgin; initial equilibrium; early data-poor period; data-rich period; very-recent/forecast. The choice of break points between these segments need not correspond directly with the settings for the bias adjustment, although some alignment might be desired. Methot and Taylor (2011) provide more detailed discussion of the bias adjustment than what is provided below but do not address the separation of time periods into separate segments. The approach is illustrated with figures associated with a recent assessment for darkblotched rockfish (Gertseva and Thorson, 2013).
 
-[[File:media-image43.png]]
+[[File:image43.png]]
 
 Figure A.1. Spawner-recruitment relationship for darkblotched rockfish (Gertseva and Thorson, 2013). Red points represent estimated recruitments, the solid black line is the stock-recruit relationship and the green line represents the adjustment to this relationship after adjustment to account for the lognormal distribution associated with each year. The “+” symbol labeled 1915 near the right side represents both the virgin and initial equilibrium of the model. The numerous red points close to the initial conditions correspond to the early years of the model with low harvest rates.
 
-[[File:media-image44.png]]
+[[File:image44.png]]
 
 Figure A.2. Timeseries of log recruitment deviations for darkblotched rockfish with 95% uncertainty intervals. The start year of the model is 1915, but recruitment deviations are estimates starting in 1870. The 45 deviation estimates for 1870–1914 inform the age structure used in the start year. The black color for the years 1960–2011 indicates the “main” recruitment deviation vector, while the blue color for the years 1870–1959 and 2012–2024 indicates the “early” and “late/forecast” recruitment deviation vectors, respectively.
 
@@ -5135,15 +5135,15 @@ Figure A.2. Timeseries of log recruitment deviations for darkblotched rockfish w
 
 # '''Recent Years/Forecast''': Here the situation is very similar to the early time period in that there are no data to inform the model about the year-to-year pattern in recruitment fluctuations so all devs will be pulled to a zero level in the MPD. The structure of SS creates no sharp dividing line between the estimation period and the forecast period. In many cases one or more recruitments at the end of the time series will lack appreciable signal in the data and should therefore be treated as forecast recruit deviations. To the degree that some variability is observed in these recruitments, partial or full bias correction may be desirable for these devs separate from the purely forecast devs, there is therefore an additional control for the level of bias correction applied to forecast deviations occurring prior to endyear+1.
 
-[[File:media-image45.png]]
+[[File:image45.png]]
 
 Figure A.3. Timeseries of standard error estimates for the log recruitment deviations for darkblotched rockfish with 95% uncertainty intervals. As in Figure A.2, the black color indicates the main recruitment period. This period with lower standard error is associated with higher variability among deviations (Figure A.2). The red line at 0.75 indicates the ''<sub>R</sub>'' value in this model.
 
-[[File:media-image46.png]]
+[[File:image46.png]]
 
 Figure A.4. Transformation of the standard error estimates (shown in Figure A.3) for darkblotched rockfish following the approach suggested by Methot and Taylor (2011). These values were used to set the 5 values controlling the degree of bias adjustment (as a fraction of ''<sub>R</sub>''<sup>2</sup>/2) to account for differences in the mean and median of the lognormal distribution from which the recruitment deviations are drawn. The red line indicates a bias adjustment of 0 up to the 1960.75, ramping up to a maximum adjustment level of 0.877 for the period 1990.4–2008.98, and reducing back to 0 starting in 2013.08. Note that these values controlling the bias adjustment need not be integer year values. Also the break points in the bias adjustment function need not match the break points between early, main, and late/forecast recruitment deviation vectors (indicated by blue and black colors in Figures A.2 and A.3). The blue line indicates a functional form that minimizes the sum of squared differences between the bias adjustment function and the transformed standard error values. The subtle differences between red and blue lines are unlikely to have any appreciable effect on the model results.
 
-[[File:media-image47.png]]
+[[File:image47.png]]
 
 Figure A.5. Comparison of timeseries of spawning depletion for darkblotched rockfish models with early recruitment deviations (starting in 1870) and without early deviations (only main recruitment deviations starting in 1960). The point estimates are similar, but the 95% uncertainty intervals are substantially different. With no recruitment deviations for the early period, the estimates of spawning depletion in the early years are very precise and uncertainty increases as the stock moves into the data rich period. In contrast, the addition of the early recruitment deviations results in a large uncertainty in spawning depletion for the early years and an increase in precision as the stock moves into the data rich period. In this application, the uncertainty associated with the recent years is independent of the assumptions about early recruitments.
 
