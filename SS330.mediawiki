@@ -1602,7 +1602,7 @@ A primary role of the SS control file is to define the parameters to be used by 
 |Functional form for the block offset
 |}
 
-== 10.3Control File Syntax ==
+== 10.3 Control File Syntax ==
 
 The control file is described here using a rather complex set-up with 2 seasons, 2 areas, 2 growth morphs, 2 genders, and 3 sub-morphs in order to demonstrate the order and interdependence of various factors.
 
