@@ -1,4 +1,13 @@
 
+gitlab:  git fetch ; git pull
+
+pandoc -t mediawiki --extract-media=. -o SS330-draft.mediawiki SS_code/3.30_Features/SS_User_Manual_3.3_Working_RDM_catch.docx
+
+unoconv -f pdf image38.wmf image38.pdf
+
+convert -density 300 -trim -bordercolor white -border 5 image38.pdf image38.png
+
+
 git fetch
 git pull
 
