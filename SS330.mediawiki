@@ -4212,7 +4212,6 @@ The following quantities are included in the sdreport vector mgmt_quantities, so
 Output filename is REBUILD.DAT
 
  <nowiki>
-
  #Title # various run summary outputs
  SS#_default_rebuild.dat
  # Number of sexes
@@ -4236,26 +4235,26 @@ Output filename is REBUILD.DAT
  # Pre-specify the year of recovery (or -1) to ignore
  -1
  # Fecundity-at-age
- # 0 1 2 3 4 5 6 7 8 9 10 &lt;deleted values&gt;
- 0 0.00159008 0.0128943 &lt;deleted values&gt;
+ # 0 1 2 3 4 5 6 7 8 9 10 <deleted values>
+ 0 0.00159008 0.0128943 <deleted values>
  #female fecundity; weighted by N in year Y_init across morphs and areas
  # Age specific selectivity and weight adjusted for discard and discard mortality
  #selex and wt for gender,fleet: 1 1
- 0.114191 0.174077 0.245545 &lt;deleted values&gt;
- 0.0248207 0.0707095 0.157683 &lt;deleted values&gt;
+ 0.114191 0.174077 0.245545 <deleted values>
+ 0.0248207 0.0707095 0.157683 <deleted values>
  #selex and wt for gender,fleet: 2 1
- 0.114191 0.174077 0.245545 &lt;deleted values&gt;
- 0.0248207 0.0707095 0.157683 &lt;deleted values&gt;
+ 0.114191 0.174077 0.245545 <deleted values>
+ 0.0248207 0.0707095 0.157683 <deleted values>
  # M and current age-structure in year Yinit: 2002
  # gender = 1
- 0.1 0.1 0.1 0.1 0.1 &lt;deleted values&gt;
- 1037.67 696.042 1468.49 &lt;deleted values&gt;
+ 0.1 0.1 0.1 0.1 0.1 <deleted values>
+ 1037.67 696.042 1468.49 <deleted values>
  # gender = 2
- 0.1 0.1 0.1 0.1 &lt;deleted values
- 1037.67 696.042 1468.49 &lt;deleted values&gt;
+ 0.1 0.1 0.1 0.1 <deleted values
+ 1037.67 696.042 1468.49 <deleted values>
  # Age-structure at Ydecl= 1999
- 902.589 668.071 1145.47 537.282 &lt;deleted values&gt;
- 902.589 668.071 1145.47 537.282 &lt;deleted values&gt;
+ 902.589 668.071 1145.47 537.282 <deleted values>
+ 902.589 668.071 1145.47 537.282 <deleted values>
  # Year for Tmin Age-structure (set to Ydecl by SS3)
  1999
  # Number of simulations
@@ -4265,12 +4264,12 @@ Output filename is REBUILD.DAT
  93
  # Historical data
  # year recruitment spawner in B0 in R project in R/S project
- 1910 1911 1912 1913 1914 1915 1916 1917 1918 1919 &lt;deleted values&gt; 2001 2002 #years (with first value representing R0)
- 8853.43 8658.22 8651.96 8645.41 8638.43 8630.75 &lt;deleted values&gt; 1594.53 2075.34 #recruits; first value is R0 (virgin)
- 63679.5 63679.5 63679.3 63678.3 63673.9 63661.6 &lt;deleted values&gt; 8614.18 7313.2 #spbio; first value is S0 (virgin)
- 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 &lt;deleted values&gt; 0 0 # in Bzero
- 0 1 1 1 1 1 1 &lt;deleted values&gt; 1 1 0 0 0 # in R project
- 0 1 1 1 1 1 1 &lt;deleted values&gt; 1 1 0 0 0 # in R/S project
+ 1910 1911 1912 1913 1914 1915 1916 1917 1918 1919 <deleted values> 2001 2002 #years (with first value representing R0)
+ 8853.43 8658.22 8651.96 8645.41 8638.43 8630.75 <deleted values> 1594.53 2075.34 #recruits; first value is R0 (virgin)
+ 63679.5 63679.5 63679.3 63678.3 63673.9 63661.6 <deleted values> 8614.18 7313.2 #spbio; first value is S0 (virgin)
+ 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 <deleted values> 0 0 # in Bzero
+ 0 1 1 1 1 1 1 <deleted values> 1 1 0 0 0 # in R project
+ 0 1 1 1 1 1 1 <deleted values> 1 1 0 0 0 # in R/S project
  # Number of years with pre-specified catches
  0
  # catches for years with pre-specified catches go next
@@ -4317,7 +4316,7 @@ Output filename is REBUILD.DAT
  rebuild.ss3
  # Number of parameter vectors: value is placeholder only, user needs to change it
  1
- # User-specific projection (1=Yes); Output replaced (1-&gt;9)
+ # User-specific projection (1=Yes); Output replaced (1->9)
  0 5 0 0.1
  # Catches and Fs (Year; 1/2/3 (F or C or SPR); value); Final row is -1
  2002 1 1
@@ -4337,7 +4336,6 @@ Output filename is REBUILD.DAT
  0
  # CV of implementation error
  0
-
  </nowiki>
 
 == 11.5 Bootstrap data files ==
@@ -5319,7 +5317,6 @@ All of the files below are ''*.ss_new'' files as output by SS.
 == 17.1 STARTER.SS ==
 
  <nowiki>
-
  #V3.23b
  #C starter comment here
  simple.dat
@@ -5351,21 +5348,17 @@ All of the files below are ''*.ss_new'' files as output by SS.
  20 23 #_min and max age over which average F will be calculated
  1 # F_report_basis: 0=raw; 1=F/Fspr; 2=F/Fmsy ; 3=F/Fbtgt
  999 # check value for end of file
-
  </nowiki>
 
 == 17.2 RUNNUMBER.SS ==
 
  <nowiki>
-
  7
-
  </nowiki>
 
 == 17.3 PROFILEVALUES.SS ==
 
  <nowiki>
-
  2 # number of parameters using profile feature
  0.4 # value for first selected parameter when runnumber equals 1
  11.0 # value for second selected parameter when runnumber equals 1
@@ -5373,7 +5366,6 @@ All of the files below are ''*.ss_new'' files as output by SS.
  11.0 # value for second selected parameter when runnumber equals 2
  0.4 # value for first selected parameter when runnumber equals 3
  13.0 # value for second selected parameter when runnumber equals 3
-
  </nowiki>
 
 etc.
@@ -5381,7 +5373,6 @@ etc.
 == 17.4 FORECAST.SS ==
 
  <nowiki>
-
  #V3.23b
  #C generic forecast file
  # for all year entries except rebuilder; enter either: actual year, -999 for styr, 0 for endyr, neg number for rel. endyr
@@ -5401,7 +5392,7 @@ etc.
  0 0 -10 0
  # 2001 2001 1991 2001 # after processing
  1 # Control rule method (1=catch=f(SSB) west coast; 2=F=f(SSB) )
- 0.4 # Control rule Biomass level for constant F (as frac of Bzero, e.g. 0.40); (Must be &gt; the no F level below)
+ 0.4 # Control rule Biomass level for constant F (as frac of Bzero, e.g. 0.40); (Must be > the no F level below)
  0.1 # Control rule Biomass level for no F (as frac of Bzero, e.g. 0.10)
  0.75 # Control rule target as fraction of Flimit (e.g. 0.75)
  3 #_N forecast loops (1=OFL only; 2=ABC; 3=get F from forecast ABC catch with allocations applied)
@@ -5410,7 +5401,7 @@ etc.
  0 #_Forecast loop control #4 (reserved for future bells&amp;whistles)
  0 #_Forecast loop control #5 (reserved for future bells&amp;whistles)
  2010 #FirstYear for caps and allocations (should be after years with fixed inputs)
- 0 # stddev of log(realized catch/target catch) in forecast (set value&gt;0.0 to cause active impl_error)
+ 0 # stddev of log(realized catch/target catch) in forecast (set value>0.0 to cause active impl_error)
  0 # Do West Coast gfish rebuilder output (0/1)
  1999 # Rebuilder: first year catch could have been set to zero (Ydecl)(-1 to set to 1999)
  2002 # Rebuilder: year for current age structure (Yinit) (-1 to set to endyear+1)
@@ -5427,7 +5418,7 @@ etc.
  -1
  # fleet assignment to allocation group (enter group ID# for each fleet, 0 for not included in an alloc group)
  0
- #_Conditional on &gt;1 allocation group
+ #_Conditional on >1 allocation group
  # allocation fraction for each of: 0 allocation groups
  # no allocation groups
  0 # Number of forecast catch levels to input (else calc catch from forecast F)
@@ -5436,8 +5427,7 @@ etc.
  #Year Seas Fleet Catch(or_F)
  #
  999 # verify end of input
-
-</nowiki>
+ </nowiki>
 
 == 17.5 CONTROL FILE ==
 
@@ -5463,7 +5453,7 @@ etc.
 
  #
 
- #_Cond 0 # N recruitment designs goes here if N_GP*nseas*area&gt;1
+ #_Cond 0 # N recruitment designs goes here if N_GP*nseas*area>1
 
  #_Cond 0 # placeholder for recruitment interaction request
 
@@ -5471,9 +5461,9 @@ etc.
 
  #
 
- #_Cond 0 # N_movement_definitions goes here if N_areas &gt; 1
+ #_Cond 0 # N_movement_definitions goes here if N_areas > 1
 
- #_Cond 1.0 # first age that moves (real age at begin of season, not integer) also cond on do_migration&gt;0
+ #_Cond 1.0 # first age that moves (real age at begin of season, not integer) also cond on do_migration>0
 
  #_Cond 1 1 1 2 4 10 # example move definition for seas=1, morph=1, source=1 dest=2, age1=4, age2=10
 
@@ -5805,7 +5795,7 @@ etc.
 
  #_Q_setup
 
- # Q_type options: &lt;0=mirror, 0=median_float, 1=mean_float, 2=parameter, 3=parm_w_random_dev, 4=parm_w_randwalk, 5=mean_unbiased_float_assign_to_parm
+ # Q_type options: <0=mirror, 0=median_float, 1=mean_float, 2=parameter, 3=parm_w_random_dev, 4=parm_w_randwalk, 5=mean_unbiased_float_assign_to_parm
 
  #_Den-dep env-var extra_se Q_type
 
@@ -6103,7 +6093,7 @@ FISHERY1%SURVEY1%SURVEY2
 
  #_Units: 0=numbers; 1=biomass; 2=F
 
- #_Errtype: -1=normal; 0=lognormal; &gt;0=T
+ #_Errtype: -1=normal; 0=lognormal; >0=T
 
  #_Fleet Units Errtype
 
@@ -6163,7 +6153,7 @@ FISHERY1%SURVEY1%SURVEY2
 
  #_discard_units (1=same_as_catchunits(bio/num); 2=fraction; 3=numbers)
 
- #_discard_errtype: &gt;0 for DF of T-dist(read CV below); 0 for normal with CV; -1 for normal with se; -2 for lognormal
+ #_discard_errtype: >0 for DF of T-dist(read CV below); 0 for normal with CV; -1 for normal with se; -2 for lognormal
 
  #Fleet Disc_units err_type
 
