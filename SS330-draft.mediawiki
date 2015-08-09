@@ -2252,12 +2252,12 @@ Until a more complete description and examples are developed, here’s the code 
    else
    {
      temp=0.0;
-     if(r_ages(a)&gt;age_err_parm(1))
+     if(r_ages(a)>age_err_parm(1))
        temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(4)));
      age_err(Use_AgeKeyZero,1,a)=(r_ages(a)+0.5)+
                                  (age_err_parm(2)+temp*(age_err_parm(3)-age_err_parm(2)));
      temp=0.0;
-     if(r_ages(a)&gt;age_err_parm(1))
+     if(r_ages(a)>age_err_parm(1))
        temp=pow((r_ages(a)-age_err_parm(1))/(r_ages(nages)- age_err_parm(1)),(age_err_parm(7)));
      age_err(Use_AgeKeyZero,2,a)=age_err_parm(5)+temp*(age_err_parm(6)-age_err_parm(5));
    }
